@@ -1,5 +1,13 @@
 [
   {
+    "file": "2026-12-15.json",
+    "window_start": "2026-12-08",
+    "window_end": "2026-12-15",
+    "generated_at": "2026-12-15T09:12:58.211135",
+    "total_candidates": 108,
+    "watchlist_hit_count": 0
+  },
+  {
     "file": "2026-12-08.json",
     "window_start": "2026-12-01",
     "window_end": "2026-12-08",

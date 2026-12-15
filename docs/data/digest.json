@@ -1,273 +1,450 @@
 {
-  "generated_at": "2026-12-08T01:46:06.134794",
-  "window_start": "2026-12-01",
-  "window_end": "2026-12-08",
-  "total_candidates": 150,
-  "watchlist_hit_count": 9,
+  "generated_at": "2026-12-15T09:12:58.211135",
+  "window_start": "2026-12-08",
+  "window_end": "2026-12-15",
+  "total_candidates": 108,
+  "watchlist_hit_count": 0,
   "source_counts": {
-    "FDA Food Recall": 16,
-    "FDA Drug Recall": 2,
-    "FDA Device Recall": 75,
-    "CPSC Recall": 9,
+    "FDA Food Recall": 9,
+    "FDA Drug Recall": 3,
+    "FDA Device Recall": 29,
+    "CPSC Recall": 15,
+    "SEC 8-K (Item 8.01: whistleblower)": 1,
     "SEC 8-K (Item 4.02: material weakness)": 1,
-    "SEC 8-K (Item 8.01: subpoena)": 2,
-    "SEC 8-K (Item 8.01: enforcement action)": 2,
-    "Marler Blog (food safety plaintiff bar)": 9,
-    "Top Class Actions": 34
+    "SEC 8-K (Item 8.01: subpoena)": 4,
+    "SEC 8-K (Item 1.05: cybersecurity incident)": 1,
+    "SEC 8-K (Item 8.01: enforcement action)": 4,
+    "Marler Blog (food safety plaintiff bar)": 10,
+    "Top Class Actions": 31
   },
   "errors": [],
   "candidates": [
     {
-      "source": "Top Class Actions",
-      "date": "2026-12-07",
-      "headline": "$12M American Express robocalls class action settlement",
-      "detail": "<p>American Express class members who received prerecorded calls about others\u2019 accounts may claim an estimated $100. File by Jan. 21, 2027.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/12m-american-express-robocalls-class-action-settlem",
-      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/12m-american-express-robocalls-class-action-settlement/",
-      "tags": [
-        "class-action"
-      ]
+      "source": "SEC 8-K (Item 4.02: material weakness)",
+      "date": "2026-12-14",
+      "headline": "Maison Solutions Inc.  (MSS)  (CIK 0001892292) \u2014 Item 4.02 8-K referencing 'material weakness'",
+      "detail": "0001213900-26-129070",
+      "url": "https://www.sec.gov/Archives/edgar/data/1892292/000121390026129070/ea0315233-8k_maison.htm",
+      "tags": []
     },
     {
-      "source": "Top Class Actions",
-      "date": "2026-12-07",
-      "headline": "Discord lawsuit: Were you or your child sexually exploited on the platform?",
-      "detail": "<p>Discord may be liable for online child exploitation. Learn more about the Discord lawsuit and see if you or your child qualifies to take legal action.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/investigations/discord-sex-abuse-lawsuit/\">Read More</a></p>\n<",
-      "url": "https://topclassactions.com/lawsuit-settlements/investigations/discord-sex-abuse-lawsuit/",
-      "tags": [
-        "class-action"
-      ]
+      "source": "SEC 8-K (Item 8.01: subpoena)",
+      "date": "2026-12-14",
+      "headline": "nmr 2026-nv1 commercial mortgage trust  (CIK 0002167696) \u2014 Item 8.01 8-K referencing 'subpoena'",
+      "detail": "0001539497-26-003329",
+      "url": "https://www.sec.gov/Archives/edgar/data/2167696/000153949726003329/exh4_4-5c42psa.htm",
+      "tags": []
     },
     {
-      "source": "Top Class Actions",
-      "date": "2026-12-07",
-      "headline": "$3.3M Legacy Professionals data breach class action settlement",
-      "detail": "<p>The Legacy Professionals settlement offers eligible consumers up to $5,000, an estimated $75 payment and 24 months of monitoring. Claim by Jan. 12, 2027.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/3-3m-legacy-professionals-data-bre",
-      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/3-3m-legacy-professionals-data-breach-class-action-settlement/",
-      "tags": [
-        "class-action"
-      ]
+      "source": "SEC 8-K (Item 8.01: subpoena)",
+      "date": "2026-12-14",
+      "headline": "nmr 2026-nv1 commercial mortgage trust  (CIK 0002167696) \u2014 Item 8.01 8-K referencing 'subpoena'",
+      "detail": "0001539497-26-003329",
+      "url": "https://www.sec.gov/Archives/edgar/data/2167696/000153949726003329/exh4_1-nmr2026nv1psa.htm",
+      "tags": []
     },
     {
-      "source": "Top Class Actions",
-      "date": "2026-12-07",
-      "headline": "Skullcandy class action lawsuit alleges fake email sale deadlines",
-      "detail": "<p>Audio products specialist Skullcandy is facing a class action lawsuit alleging it sends marketing emails with false deadlines for discounts on its headphones, earbuds, speakers and other products.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/sku",
-      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/skullcandy-class-action-lawsuit-alleges-fake-email-sale-deadlines/",
-      "tags": [
-        "class-action"
-      ]
+      "source": "SEC 8-K (Item 8.01: subpoena)",
+      "date": "2026-12-14",
+      "headline": "nmr 2026-nv1 commercial mortgage trust  (CIK 0002167696) \u2014 Item 8.01 8-K referencing 'subpoena'",
+      "detail": "0001539497-26-003329",
+      "url": "https://www.sec.gov/Archives/edgar/data/2167696/000153949726003329/exh4_3-v24psa.htm",
+      "tags": []
     },
     {
-      "source": "Top Class Actions",
-      "date": "2026-12-07",
-      "headline": "Judge OKs $90M in turkey lawsuit deals over price-fixing allegations",
-      "detail": "<p>A federal judge has granted final approval to $90.2 million in settlements that resolve the remaining claims of direct buyers in a turkey lawsuit over alleged price-fixing.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/judge-oks-90m-in-turkey-law",
-      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/judge-oks-90m-in-turkey-lawsuit-deals-over-price-fixing-allegations/",
-      "tags": [
-        "class-action"
-      ]
+      "source": "SEC 8-K (Item 8.01: subpoena)",
+      "date": "2026-12-14",
+      "headline": "nmr 2026-nv1 commercial mortgage trust  (CIK 0002167696) \u2014 Item 8.01 8-K referencing 'subpoena'",
+      "detail": "0001539497-26-003329",
+      "url": "https://www.sec.gov/Archives/edgar/data/2167696/000153949726003329/exh4_2-v25psa.htm",
+      "tags": []
     },
     {
-      "source": "Top Class Actions",
-      "date": "2026-12-07",
-      "headline": "Liberty Mutual sued for allegedly calling consumers listed on Do Not Call Registry",
-      "detail": "<p>A California consumer claims Liberty Mutual repeatedly called and texted his cellphone number to sell auto insurance, even though his number has been listed on the National Do Not Call Registry since 2010.\u00a0... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsui",
-      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/liberty-mutual-sued-for-allegedly-calling-consumers-listed-on-do-not-call-registry/",
-      "tags": [
-        "class-action"
-      ]
+      "source": "SEC 8-K (Item 8.01: enforcement action)",
+      "date": "2026-12-14",
+      "headline": "nmr 2026-nv1 commercial mortgage trust  (CIK 0002167696) \u2014 Item 8.01 8-K referencing 'enforcement action'",
+      "detail": "0001539497-26-003329",
+      "url": "https://www.sec.gov/Archives/edgar/data/2167696/000153949726003329/exh4_4-5c42psa.htm",
+      "tags": []
     },
     {
-      "source": "Top Class Actions",
-      "date": "2026-12-07",
-      "headline": "Carbon monoxide leaks linked to two deaths trigger Ford recall",
-      "detail": "<p>Ford is recalling more than 700,000 vehicles due to a defect that may cause carbon monoxide to enter the cabin, posing a serious risk of death or illness.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/carbon-monoxide-leaks-linked-to-two-deaths-tr",
-      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/carbon-monoxide-leaks-linked-to-two-deaths-trigger-ford-recall/",
+      "source": "SEC 8-K (Item 8.01: enforcement action)",
+      "date": "2026-12-14",
+      "headline": "nmr 2026-nv1 commercial mortgage trust  (CIK 0002167696) \u2014 Item 8.01 8-K referencing 'enforcement action'",
+      "detail": "0001539497-26-003329",
+      "url": "https://www.sec.gov/Archives/edgar/data/2167696/000153949726003329/exh4_3-v24psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: enforcement action)",
+      "date": "2026-12-14",
+      "headline": "nmr 2026-nv1 commercial mortgage trust  (CIK 0002167696) \u2014 Item 8.01 8-K referencing 'enforcement action'",
+      "detail": "0001539497-26-003329",
+      "url": "https://www.sec.gov/Archives/edgar/data/2167696/000153949726003329/exh4_1-nmr2026nv1psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: enforcement action)",
+      "date": "2026-12-14",
+      "headline": "nmr 2026-nv1 commercial mortgage trust  (CIK 0002167696) \u2014 Item 8.01 8-K referencing 'enforcement action'",
+      "detail": "0001539497-26-003329",
+      "url": "https://www.sec.gov/Archives/edgar/data/2167696/000153949726003329/exh4_2-v25psa.htm",
+      "tags": []
+    },
+    {
+      "source": "Marler Blog (food safety plaintiff bar)",
+      "date": "2026-12-14",
+      "headline": "CDC\u2019s Final 2026\u00a0Cyclospora\u00a0Count Is 21,642 Sick and 1,204 Hospitalized, Eighteen Times Last Year. The Parsley Outbreak Sickened 175 People at Seven Mediterranean Restaurants for the Third Year Running, and No One Recalled Anything or Named the Supplier.",
+      "detail": "<figure class=\"wp-block-image aligncenter size-large\" style=\"height: auto; height: auto;\"><img alt=\"\" class=\"wp-image-48610\" height=\"482\" src=\"https://www.marlerblog.com/files/2026/08/bmarler_The_Fifty-State_Cyclospora_Count_Is_Now_30523._Where__6fc73980-5c87-45f6-ab0c-00f8abef7075_0-640x482.png\" st",
+      "url": "https://www.marlerblog.com/case-news/cdcs-final-2026-cyclospora-count-is-21642-sick-and-1204-hospitalized-eighteen-times-last-year-the-parsley-outbreak-sickened-175-people-at-seven-mediterranean-restaurants-for-the/",
       "tags": [
-        "class-action",
         "fatality-linked"
       ]
     },
     {
-      "source": "Marler Blog (food safety plaintiff bar)",
-      "date": "2026-12-06",
-      "headline": "A Tip of the Pen to Phyllis Entis: The Milk Powder Plant That Told FDA No",
-      "detail": "<figure class=\"wp-block-image aligncenter size-large\" style=\"height: auto; height: auto;\"><img alt=\"\" class=\"wp-image-49656\" height=\"359\" src=\"https://www.marlerblog.com/files/2026/12/bmarler_Editorial_photograph_industrial_dairy_processing_plan_af1ab2c5-3dc4-4247-9259-c52b82ef218f_3-640x359.png\" st",
-      "url": "https://www.marlerblog.com/case-news/a-tip-of-the-pen-to-phyllis-entis-the-milk-powder-plant-that-told-fda-no/",
-      "tags": []
+      "source": "Top Class Actions",
+      "date": "2026-12-14",
+      "headline": "Honda, Denso fuel pump class action settlement",
+      "detail": "<p>The Honda and Denso class action settlement offers fuel pump cost reimbursement and up to 15 years or 150,000 miles of repairs for eligible vehicles.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/honda-denso-fuel-pump-class-action-set",
+      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/honda-denso-fuel-pump-class-action-settlement/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-14",
+      "headline": "Class action lawsuit claims Dr. Squatch falsely advertised products as \u2018Made in USA\u2019",
+      "detail": "<p>A new class action lawsuit accuses personal care company Dr. Squatch of falsely advertising its products as \u201cMade in USA.\u201d... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/class-action-lawsuit-claims-dr-squatch-falsely-advertised-products-as-made-in",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/class-action-lawsuit-claims-dr-squatch-falsely-advertised-products-as-made-in-usa/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-14",
+      "headline": "Costco class action lawsuit alleges \u2018ethically sourced\u2019 products rely on child labor",
+      "detail": "<p>Costco is facing a class action lawsuit alleging the company misrepresented its efforts to prevent child and forced labor in the products available to members.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/costco-class-action-lawsuit-alleges-ethi",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/costco-class-action-lawsuit-alleges-ethically-sourced-products-rely-on-child-labor/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-14",
+      "headline": "Class action lawsuit claims gas stations used AI to fix fuel prices",
+      "detail": "<p>A new class action lawsuit accuses Wawa, Speedway and four other major fuel retailers of using a common pricing algorithm to stop competing and push gas prices higher.<br />\n... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/class-action-lawsuit-clai",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/class-action-lawsuit-claims-gas-stations-used-ai-to-fix-fuel-prices/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-14",
+      "headline": "Perplexity faces class action over alleged Comet tracking despite privacy settings",
+      "detail": "<p>Perplexity is facing a new class action lawsuit alleging its Comet web browser sent users\u2019 browsing activity to the company even after they switched off a privacy setting.<br />\n... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/perplexity-faces-clas",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/perplexity-faces-class-action-over-alleged-comet-tracking-despite-privacy-settings/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-14",
+      "headline": "More than 56K Ford Explorer, Transit vehicles recalled over engine defect",
+      "detail": "<p>Ford is recalling more than 56,000 vehicles over a defect that could cause engine failure or an underhood fire. The recall affects certain Ford Explorer and Transit models in which a connecting rod can break and allow engine oil to leak onto hot surfaces, raising the risk of a fire.... <a class=\"",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/more-than-56k-ford-explorer-transit-vehicles-recalled-over-engine-defect/",
+      "tags": [
+        "class-action"
+      ]
     },
     {
       "source": "Marler Blog (food safety plaintiff bar)",
-      "date": "2026-12-06",
-      "headline": "Project 2027 Is Now a Shorter Draft. Thirty-Six Things to Do for Safer Food in 2027, and One for the Long Term.",
-      "detail": "<figure class=\"wp-block-image aligncenter size-large\" style=\"height: auto; height: auto;\"><img alt=\"\" class=\"wp-image-49653\" height=\"615\" src=\"https://www.marlerblog.com/files/2026/12/Screenshot-2026-12-06-at-7.13.29-AM-640x615.png\" style=\"height: auto; height: auto;\" width=\"640\" /></figure>\n<p clas",
-      "url": "https://www.marlerblog.com/case-news/project-2027-is-now-a-shorter-draft-thirty-six-things-to-do-for-safer-food-in-2027-and-one-for-the-long-term/",
-      "tags": []
-    },
-    {
-      "source": "Marler Blog (food safety plaintiff bar)",
-      "date": "2026-12-05",
-      "headline": "Weekend Wrap-Up: CDC Put in Writing That a Chico Swimming Hole Passed Its Water Test While the Outbreak Strain Sat in the Sediment and Three Children Developed Kidney Failure. FDA Opened the Largest\u00a0E. coli\u00a0O145 Outbreak on the American Record With No Food Named, and Its Report on the Chicken Wraps Blacked Out the Brand and the Number of States. A Milk Powder Plant Told FDA No to a Full Recall Three Times. And the Oyster River Went to a Sixth Round.",
+      "date": "2026-12-12",
+      "headline": "Weekend Wrap-Up: Mexican Inspectors Wrote Up Five Major Irregularities at the Taylor Farms Plant the Day After FDA Named It and Sent the Findings to FDA. The Public Read Them in the Washington Post Five Months Later. FDA\u2019s Own Closing Report on the Alfalfa Sprout Outbreak Shows Its Samples Carried the Outbreak Strain in June, Seven Weeks Before Anyone Was Told. An FDA Official Says the Agency Is Considering Naming More Companies. And the Oyster River Went Six Rounds Without a Clean One.",
       "detail": "<figure class=\"wp-block-image aligncenter size-large\" style=\"height: auto; height: auto;\"><img alt=\"\" class=\"wp-image-49104\" height=\"336\" src=\"https://www.marlerblog.com/files/2026/09/wrapup-social-link-1200x630-1-1-640x336.png\" style=\"height: auto; height: auto;\" width=\"640\" /></figure>\n<p class=\"w",
-      "url": "https://www.marlerblog.com/case-news/weekend-wrap-up-cdc-put-in-writing-that-a-chico-swimming-hole-passed-its-water-test-while-the-outbreak-strain-sat-in-the-sediment-and-three-children-developed-kidney-failure-fda-opened-the-largest/",
+      "url": "https://www.marlerblog.com/case-news/weekend-wrap-up-mexican-inspectors-wrote-up-five-major-irregularities-at-the-taylor-farms-plant-the-day-after-fda-named-it-and-sent-the-findings-to-fda-the-public-read-them-in-the-washington-post-fi/",
       "tags": [
         "multi-state"
       ]
     },
     {
       "source": "Marler Blog (food safety plaintiff bar)",
-      "date": "2026-12-04",
-      "headline": "The Water Was Theirs. So Was the Duty.",
-      "detail": "<figure class=\"wp-block-image aligncenter size-large\" style=\"height: auto; height: auto;\"><img alt=\"\" class=\"wp-image-49648\" height=\"359\" src=\"https://www.marlerblog.com/files/2026/12/bmarler_A_quiet_public_lake_swimming_beach_in_summer_late_aft_17a016f8-9418-4ebc-83f6-f40420984ad1_2-640x359.png\" st",
-      "url": "https://www.marlerblog.com/case-news/the-water-was-theirs-so-was-the-duty/",
+      "date": "2026-12-12",
+      "headline": "Thank You, Washington Post: It Took a Newspaper to Show Us the Inside of the Taylor Farms de M\u00e9xico Plant",
+      "detail": "<figure class=\"wp-block-image aligncenter size-large\" style=\"height: auto; height: auto;\"><img alt=\"\" class=\"wp-image-49701\" height=\"359\" src=\"https://www.marlerblog.com/files/2026/12/bmarler_Editorial_documentary_photograph_interior_of_a_large__191bba2c-b84c-40fa-a560-8c8d52793af8_1-640x359.png\" st",
+      "url": "https://www.marlerblog.com/case-news/thank-you-washington-post-it-took-a-newspaper-to-show-us-the-inside-of-the-taylor-farms-de-mexico-plant/",
+      "tags": [
+        "multi-state",
+        "class-action",
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "Marler Blog (food safety plaintiff bar)",
+      "date": "2026-12-12",
+      "headline": "A Better\u00a0Salmonella\u00a0Vaccine for Chickens Is in the Lab. Who Is Going to Pay for It?",
+      "detail": "<figure class=\"wp-block-image aligncenter size-large\" style=\"height: auto; height: auto;\"><img alt=\"\" class=\"wp-image-49698\" height=\"359\" src=\"https://www.marlerblog.com/files/2026/12/bmarler_Editorial_photograph_a_single_white_broiler_chick_sta_22d221fa-3510-4514-8025-3bcf56f49603_1-640x359.png\" st",
+      "url": "https://www.marlerblog.com/case-news/a-better-salmonella-vaccine-for-chickens-is-in-the-lab-who-is-going-to-pay-for-it/",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: whistleblower)",
+      "date": "2026-12-11",
+      "headline": "ODYSSEY MARINE EXPLORATION INC  (OMEX)  (CIK 0000798528) \u2014 Item 8.01 8-K referencing 'whistleblower'",
+      "detail": "0001193125-26-493784",
+      "url": "https://www.sec.gov/Archives/edgar/data/798528/000119312526493784/d191698d8k.htm",
+      "tags": [
+        "whistleblower"
+      ]
+    },
+    {
+      "source": "Marler Blog (food safety plaintiff bar)",
+      "date": "2026-12-11",
+      "headline": "A Tip of the Pen to Bloomberg Law\u2019s Skye Witley: An FDA Official Now Says the Agency Is Considering Naming More of the Companies Behind Outbreaks. Here Is Why It Should, and What Has to Come Next.",
+      "detail": "<figure class=\"wp-block-image aligncenter size-large\" style=\"height: auto; height: auto;\"><img alt=\"\" class=\"wp-image-49695\" height=\"359\" src=\"https://www.marlerblog.com/files/2026/12/bmarler_Editorial_photograph_of_a_fountain_pen_resting_on_a_p_9e3a4c01-3884-433b-a0bb-4decb0297fb5_2-640x359.png\" st",
+      "url": "https://www.marlerblog.com/case-news/a-tip-of-the-pen-to-bloomberg-laws-skye-witley-an-fda-official-now-says-the-agency-is-considering-naming-more-of-the-companies-behind-outbreaks-here-is-why-it-should-and-what-has-to-come-n/",
       "tags": []
     },
     {
       "source": "Marler Blog (food safety plaintiff bar)",
-      "date": "2026-12-04",
-      "headline": "The Federal Definition of Ultra-Processed Food Is Out. It Is for Research Only, It Counts Every Sucralose Soda and Keeps Nitrite-Cured Meat In, and It Will Not Say the Word Harm. Here Is the Scorecard I Promised.",
-      "detail": "<figure class=\"wp-block-image aligncenter size-large\" style=\"height: auto; height: auto;\"><img alt=\"\" class=\"wp-image-49645\" height=\"359\" src=\"https://www.marlerblog.com/files/2026/12/bmarler_editorial_photograph_a_single_page_of_a_federal_docum_e9f222ae-36fe-4ec7-8ed7-da3eaa82acb7_1-640x359.png\" st",
-      "url": "https://www.marlerblog.com/case-news/the-federal-definition-of-ultra-processed-food-is-out-it-is-for-research-only-it-counts-every-sucralose-soda-and-keeps-nitrite-cured-meat-in-and-it-will-not-say-the-word-harm-here-is-the-scorecard/",
+      "date": "2026-12-11",
+      "headline": "Marler Clark Asks FDA to Put Warning Labels on Raw Milk Cheese and Raw Sprouts",
+      "detail": "<p class=\"wp-block-paragraph\"><em>Two citizen petitions filed today ask the agency to give cheese made from unpasteurized milk and raw sprouts the same kind of warning it has required on unpasteurized juice since 1998</em></p>\n<figure class=\"wp-block-image aligncenter size-large\" style=\"height: auto",
+      "url": "https://www.marlerblog.com/case-news/marler-clark-asks-fda-to-put-warning-labels-on-raw-milk-cheese-and-raw-sprouts/",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "Marler Blog (food safety plaintiff bar)",
+      "date": "2026-12-11",
+      "headline": "Bring Back the Microbiological Data Program: USDA, FDA, or a Law From Congress?",
+      "detail": "<figure class=\"wp-block-image aligncenter size-large\" style=\"height: auto; height: auto;\"><img alt=\"\" class=\"wp-image-49692\" height=\"359\" src=\"https://www.marlerblog.com/files/2026/12/bmarler_editorial_photograph_of_an_empty_stainless-steel_labo_f8112327-1969-458e-b015-b88fe7690a63_0-640x359.png\" st",
+      "url": "https://www.marlerblog.com/case-news/bring-back-the-microbiological-data-program-usda-fda-or-a-law-from-congress/",
       "tags": [
         "fatality-linked"
       ]
     },
     {
       "source": "Top Class Actions",
-      "date": "2026-12-04",
-      "headline": "$200K Philly Pops ticket refund class action settlement",
-      "detail": "<p>Philly Pops ticket buyers can claim a share of a $200,000 settlement over canceled concerts without refunds. Claims must be submitted by Feb. 9, 2027.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/200k-philly-pops-ticket-refund-class-",
-      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/200k-philly-pops-ticket-refund-class-action-settlement/",
+      "date": "2026-12-11",
+      "headline": "$74M Amgen securities class action settlement",
+      "detail": "<p>Amgen agreed to a $74 million securities class action settlement over alleged concealed tax liabilities. Shareholders can file claims by Feb. 9, 2027.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/74m-amgen-securities-class-action-set",
+      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/74m-amgen-securities-class-action-settlement/",
       "tags": [
         "class-action"
       ]
     },
     {
       "source": "Top Class Actions",
-      "date": "2026-12-04",
-      "headline": "$5.47M Johnson Controls data breach class action settlement",
-      "detail": "<p>Johnson Controls data breach class members can claim up to $5,000 or an estimated $50, plus credit monitoring, by Feb. 1, 2027.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/5-47m-johnson-controls-data-breach-class-action-settlement/\"",
-      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/5-47m-johnson-controls-data-breach-class-action-settlement/",
+      "date": "2026-12-11",
+      "headline": "Sprouts class action lawsuit alleges early morning marketing texts violated TCPA",
+      "detail": "<p>A new class action lawsuit claims Sprouts sent promotional text messages at 5:18 a.m. on two mornings, in violation of the Telephone Consumer Protection Act (TCPA). ... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/sprouts-class-action-lawsuit-alleg",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/sprouts-class-action-lawsuit-alleges-early-morning-marketing-texts-violated-tcpa/",
       "tags": [
         "class-action"
       ]
     },
     {
       "source": "Top Class Actions",
-      "date": "2026-12-04",
-      "headline": "KIND class action lawsuits claim \u2018zero added sugar\u2019 bars contain sugar",
-      "detail": "<p>At least five new class action lawsuits claim KIND misleads consumers by marketing its ZEROg Added Sugar nut bars as having zero added sugar when they are sweetened with allulose. The lawsuits, filed between Aug. 28 and Nov. 5, cover all four flavors of the bars.... <a class=\"simple-btn-link\" hre",
-      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/kind-class-action-lawsuits-claim-zero-added-sugar-bars-contain-sugar/",
+      "date": "2026-12-11",
+      "headline": "Optimum class action lawsuit alleges hidden $6 internet fee inflates prices",
+      "detail": "<p>A new class action lawsuit alleges Optimum advertises flat monthly prices for internet service but charges customers an additional, unavoidable \"Network Enhancement Fee\" (NEF).... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/optimum-class-action-la",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/optimum-class-action-lawsuit-alleges-hidden-6-internet-fee-inflates-prices/",
       "tags": [
         "class-action"
       ]
     },
     {
       "source": "Top Class Actions",
-      "date": "2026-12-04",
-      "headline": "Stop & Shop accused of hidden \u2018pickup fees\u2019 in class action lawsuit",
-      "detail": "<p>A new class action lawsuit alleges Stop &#038; Shop failed to disclose a $3.95 pickup fee when consumers place online pickup orders.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/stop-shop-accused-of-hidden-pickup-fees-in-class-action-lawsuit/\">R",
-      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/stop-shop-accused-of-hidden-pickup-fees-in-class-action-lawsuit/",
+      "date": "2026-12-11",
+      "headline": "United Airlines class action lawsuit claims hourly workers owed unpaid overtime",
+      "detail": "<p>A former hourly, non-exempt employee filed a class action lawsuit accusing United Airlines of failing to properly pay Colorado employees for overtime and off-the-clock work.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/united-airlines-class-acti",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/united-airlines-class-action-lawsuit-claims-hourly-workers-owed-unpaid-overtime/",
       "tags": [
         "class-action"
       ]
     },
     {
       "source": "Top Class Actions",
-      "date": "2026-12-04",
-      "headline": "California DoorDash DashLink and other route delivery drivers: You may be owed money for unpaid wages",
-      "detail": "<p>Did you deliver DoorDash DashLink or similar multi-stop package routes in California since November 2022? You may have been misclassified as an independent contractor and be owed unpaid wages. See if you may qualify.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settleme",
-      "url": "https://topclassactions.com/lawsuit-settlements/investigations/california-dashlink-route-delivery-driver-lawsuit/",
+      "date": "2026-12-11",
+      "headline": "AARP sued over alleged data breach as members report increased spam calls, messages",
+      "detail": "<p>AARP is facing two class action lawsuits claiming the nonprofit failed to secure members' personal information before hackers allegedly broke into its systems in November.\u00a0... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/aarp-sued-over-alleged-data",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/aarp-sued-over-alleged-data-breach-as-members-report-increased-spam-calls-messages/",
       "tags": [
         "class-action"
       ]
     },
     {
       "source": "Top Class Actions",
-      "date": "2026-12-04",
-      "headline": "FTC refunds issued in November 2026: Who\u2019s getting paid?",
-      "detail": "<p>Check your mailbox or inbox! In November, the Federal Trade Commission sent the following refunds to consumers and students who qualified.\u00a0... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/ftc-refunds-issued-in-november-2026-whos-getting-paid/\">Read",
-      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/ftc-refunds-issued-in-november-2026-whos-getting-paid/",
+      "date": "2026-12-11",
+      "headline": "Tandem Diabetes recalls Mobi insulin pumps over false occlusion alarms",
+      "detail": "<p>Tandem Diabetes is recalling its Tandem Mobi insulin pumps, citing concerns over false-positive occlusion alarms.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/tandem-diabetes-recalls-mobi-insulin-pumps-over-false-occlusion-alarms/\">Read More</a>",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/tandem-diabetes-recalls-mobi-insulin-pumps-over-false-occlusion-alarms/",
       "tags": [
         "class-action"
       ]
     },
     {
       "source": "CPSC Recall",
-      "date": "2026-12-03T00:00:00",
-      "headline": "Fantasia Trading Recalls AnkerWork Speakers Due to Risk of Serious Injury from Overheating and Fire Hazards",
-      "detail": "This recall involves AnkerWork S500 Portable Conference Speakers. The portable conference speakers have a rounded, low-profile design, featuring a black upper surface with a speaker grille, metallic-silver side housing, and four front control buttons. Each unit bears a unique serial number (\"SN\"), a",
-      "url": "https://cpsc.gov/Recalls/2027/Fantasia-Trading-Recalls-AnkerWork-Speakers-Due-to-Risk-of-Serious-Injury-from-Overheating-and-Fire-Hazards",
-      "tags": []
-    },
-    {
-      "source": "CPSC Recall",
-      "date": "2026-12-03T00:00:00",
-      "headline": "Harppa Expands Recall of Convertible High Chairs Due to Risk of Serious Injury or Death from Fall and Entrapment Hazards; Violate Mandatory Standard for High Chairs",
-      "detail": "This recall involves Harppa branded 4-in-1 convertible high chairs (Model BHC001). They were sold in green, pink and gray and have a matching plastic seat frame, metal legs, a tray, cushioned seat insert and a footrest. The high chair converts into a toddler arm chair, baby dining chair, and baby ro",
-      "url": "https://cpsc.gov/Recalls/2027/Harppa-Expands-Recall-of-Convertible-High-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-and-Entrapment-Hazards-Violate-Mandatory-Standard-for-High-Chairs",
+      "date": "2026-12-10T00:00:00",
+      "headline": "Alliance Sports Group Recalls HALO Power Banks Due to Risk of Serious Injury or Death from Fire or Burn Hazards",
+      "detail": "This recall involves the HALO Lipstick Power Banks. The portable power banks have a foldable plug and two charging ports and came with a USB cable and a lanyard. They were sold in the following colors or patterns as described on the product packaging: black (Midnight, model HAL-PBK-0060); dark blue ",
+      "url": "https://cpsc.gov/Recalls/2027/Alliance-Sports-Group-Recalls-HALO-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-or-Burn-Hazards",
       "tags": [
         "fatality-linked"
       ]
     },
     {
       "source": "CPSC Recall",
-      "date": "2026-12-03T00:00:00",
-      "headline": "Hunt Arsenal Recalls Climbing Stick Aiders Due to Risk of Serious Injury or Death from Fall Hazard",
-      "detail": "This recall involves MAXX STEP Double and Triple Climbing Stick Aiders. The products are tree ladders that come with two or three step plates connected by a support rope. The double step plates are Model 1352 and the triple step plates are Model 1353.  The model numbers can be found on the packaging",
-      "url": "https://cpsc.gov/Recalls/2027/Hunt-Arsenal-Recalls-Climbing-Stick-Aiders-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
+      "date": "2026-12-10T00:00:00",
+      "headline": "Bestway Recalls Certain Bestway and Coleman Above-Ground Pools with Compression Straps Due to Drowning Hazard",
+      "detail": "Bestway (Hong Kong) International Ltd. and Bestway (USA) Inc. are recalling certain Bestway and Coleman-licensed 48-inch and taller above-ground pools. In some circumstances that may be associated with installation, the compression strap that runs on the inside of the pool legs may create a foothold",
+      "url": "https://cpsc.gov/Recalls/2027/Bestway-Recalls-Certain-Bestway-and-Coleman-Above-Ground-Pools-with-Compression-Straps-Due-to-Drowning-Hazard",
+      "tags": []
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-10T00:00:00",
+      "headline": "BRIGHTZ Recalls StreamerBrightz Lighted Tassels Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Coin Batteries",
+      "detail": "This recall involves StreamerBrightz lighted tassels, models I2731 and I2731-AM. The lighted tassels come in pastel iridescent colors and have a white plastic end that attaches to a bicycle. They are packaged with a paper label that has a rainbow and stars on a purple background with the words \u201cTRY ",
+      "url": "https://cpsc.gov/Recalls/2027/BRIGHTZ-Recalls-StreamerBrightz-Lighted-Tassels-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries",
       "tags": [
         "fatality-linked"
       ]
     },
     {
       "source": "CPSC Recall",
-      "date": "2026-12-03T00:00:00",
-      "headline": "LeMieux Recalls Children\u2019s Horseback Riding Stirrups Due to Risk of Serious Injury from Fall Hazard",
-      "detail": "This recall involves LeMieux Junior Vector Balance Stirrups. The stirrups are made of aluminum and feature a hinged release arm on the outer side that is designed to open in the event of some falls. The recalled stirrups were sold in one junior size and in aluminum (gray), black, and rose gold color",
-      "url": "https://cpsc.gov/Recalls/2027/LeMieux-Recalls-Childrens-Horseback-Riding-Stirrups-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+      "date": "2026-12-10T00:00:00",
+      "headline": "Capital Brands Recalls About 31.5 Million Nutribullet 600 and 900 Series Blenders Due to Laceration and Burn Hazards",
+      "detail": "This recall involves Nutribullet 600 and 900 series blenders. The personal blenders come in a variety of colors and include a 600-watt or 900-watt motor. \u201cNutribullet\u201d is printed on the front of the blender\u2019s base and \u201c600W\u201d or \u201c900W\u201d is embossed on the underside. A full list of blender models with ",
+      "url": "https://cpsc.gov/Recalls/2027/Capital-Brands-Recalls-About-31-5-Million-Nutribullet-600-and-900-Series-Blenders-Due-to-Laceration-and-Burn-Hazards",
       "tags": []
     },
     {
       "source": "CPSC Recall",
-      "date": "2026-12-03T00:00:00",
-      "headline": "Teton Outfitters Recalls 509 and 509 for Polaris Youth Tactical 2.0 Helmets Due to Risk of Serious Injury from Lead Exposure; Violate Federal Lead Content Ban",
-      "detail": "This recall involves 509 branded Youth Tactical 2.0 helmets sold in sizes Youth Small (YSM), Youth Medium (YMD), and Youth Large (YLG) in the following color combinations: Black Camouflage, Black Legacy (Black), Black/Red, Emerald (Teal/Black), Legacy (Black/White), Sharkskin (Blue/Red), Speedsta Co",
-      "url": "https://cpsc.gov/Recalls/2027/Teton-Outfitters-Recalls-509-and-509-for-Polaris-Youth-Tactical-2-0-Helmets-Due-to-Risk-of-Serious-Injury-from-Lead-Exposure-Violate-Federal-Lead-Content-Ban",
-      "tags": []
-    },
-    {
-      "source": "CPSC Recall",
-      "date": "2026-12-03T00:00:00",
-      "headline": "Yucenan Recalls Sonew Hair Dryers Due to Risk of Serious Injury or Death from Shock and Electrocution; Violate Federal Regulations for Hairdryers",
-      "detail": "This recall involves Sonew One Step Hair Dryer and Styler, model number XR-8801. The hair dryers are black hot air dryer paddle brushes with pink brush bristles. There are three heat settings on the hair dryers. XRUI and the model name XR-8801 are printed on the top of the product packaging.",
-      "url": "https://cpsc.gov/Recalls/2027/Yucenan-Recalls-Sonew-Hair-Dryers-Due-To-Risk-of-Serious-Injury-or-Death-from-Shock-and-Electrocution-Violate-Federal-Regulations-for-Hairdryers",
+      "date": "2026-12-10T00:00:00",
+      "headline": "Coleman Recalls Camping Stoves Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+      "detail": "This recall involves Coleman Dual Fuel 2 Burner Camping Stove Model 424, Coleman Single Fuel 2 Burner Camping Stove Model 425, and the Valve/Generator replacement parts (4126601 and 4246601) used with models 424 and 425. The stoves consist of a metal case with a carrying handle and a removable exter",
+      "url": "https://cpsc.gov/Recalls/2027/Coleman-Recalls-Camping-Stoves-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards",
       "tags": [
         "fatality-linked"
       ]
     },
     {
-      "source": "SEC 8-K (Item 8.01: subpoena)",
-      "date": "2026-12-03",
-      "headline": "Benchmark 2026-V25 Mortgage Trust  (CIK 0002155221) \u2014 Item 8.01 8-K referencing 'subpoena'",
-      "detail": "0001539497-26-003150",
-      "url": "https://www.sec.gov/Archives/edgar/data/2155221/000153949726003150/exh4_1-v25psa.htm",
+      "source": "CPSC Recall",
+      "date": "2026-12-10T00:00:00",
+      "headline": "Magnicore Laboratories Recalls Magnecron Fidget Magnetic Jewelry Due to Risk of Serious Injury or Death from Magnet Ingestion; Violates Mandatory Standard for Magnets",
+      "detail": "This recall involves the Magnecron MAGLEV fidget bracelets and necklaces, original and gold-plated editions. The modular jewelry consists of a nylon cord with strung magnets and a clasp. The bracelets were sold in custom lengths. The necklace measures about 30 inches long.",
+      "url": "https://cpsc.gov/Recalls/2027/Magnicore-Laboratories-Recalls-Magnecron-Fidget-Magnetic-Jewelry-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violates-Mandatory-Standard-for-Magnets",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-10T00:00:00",
+      "headline": "Make Believe Ideas Recalls \u2018I Spy a Fly!\u2019 Board Books Due to Choking Hazard",
+      "detail": "This recall involves the recalled \u201cI Spy a Fly!\u201d board books showing a green frog with orange netting on the front cover below the book title. The final page shows an image of a purple fly with four iridescent plastic wings. The recalled books were sold with ISBN: 9781836422594 or 9781836427131, whi",
+      "url": "https://cpsc.gov/Recalls/2027/Make-Believe-Ideas-Recalls-I-Spy-a-Fly-Board-Books-Due-to-Choking-Hazard",
       "tags": []
     },
     {
-      "source": "SEC 8-K (Item 8.01: enforcement action)",
-      "date": "2026-12-03",
-      "headline": "Benchmark 2026-V25 Mortgage Trust  (CIK 0002155221) \u2014 Item 8.01 8-K referencing 'enforcement action'",
-      "detail": "0001539497-26-003150",
-      "url": "https://www.sec.gov/Archives/edgar/data/2155221/000153949726003150/exh4_1-v25psa.htm",
+      "source": "CPSC Recall",
+      "date": "2026-12-10T00:00:00",
+      "headline": "Min Deal Recalls FIODAY Bicycle Helmet and Pads Sets Due to Risk of Serious Injury or Death from Head Injury; Violate Mandatory Standard for Bicycle Helmets",
+      "detail": "This recall involves FIODAY-branded bicycle helmet and pads sets. The sets consist of a helmet, knee pads, and elbow pads. Only the bicycle helmets are subject to this recall. The helmets were sold in white with pink flowers and in blue with dinosaurs, and in size small (S), fitting a head circumfer",
+      "url": "https://cpsc.gov/Recalls/2027/Min-Deal-Recalls-FIODAY-Bicycle-Helmet-and-Pads-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Head-Injury-Violate-Mandatory-Standard-for-Bicycle-Helmets",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-10T00:00:00",
+      "headline": "Oitnlaughter Recalls Video Game LED Finger Lights Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+      "detail": "This recall involves Oitnlaughter Video Game Finger Lights. The finger lights come in a 36-piece-set including the colors red, blue, purple, green, orange and pink. When activated, the finger lights project six game designs (arcade joystick, game controller, handheld game console, classic gamepad, r",
+      "url": "https://cpsc.gov/Recalls/2027/Oitnlaughter-Recalls-Video-Game-LED-Finger-Lights-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-10T00:00:00",
+      "headline": "OLLIEGE Recalls Halloween LED Finger Lights Toys Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Toys",
+      "detail": "This recall involves Olliege Halloween LED Finger Lights. The finger lights come in a 12-piece-set including six different colors: green, white, orange, blue, red and purple (two of each color). When activated, the finger lights project Halloween themed patterns.",
+      "url": "https://cpsc.gov/Recalls/2027/OLLIEGE-Recalls-Halloween-LED-Finger-Lights-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Toys",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-10T00:00:00",
+      "headline": "Quince Recalls Electric Stainless-Steel Salt and Pepper Mills Due to Risk of Serious Injury from Burn and Fire Hazards",
+      "detail": "This recall involves Quince electric, stainless steel salt and pepper mills. The mills were sold individually and in sets of two, measure about 8.42 inches high and about 2.16 inches in diameter and are powered by AAA batteries. The mills have a clear oval-shaped window on the front and a copper-col",
+      "url": "https://cpsc.gov/Recalls/2027/Quince-Recalls-Electric-Stainless-Steel-Salt-and-Pepper-Mills-Due-to-Risk-of-Serious-Injury-from-Burn-and-Fire-Hazards",
+      "tags": []
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-10T00:00:00",
+      "headline": "SHEIN Distribution Corporation Recalls Magnetic Balls Due to Risk of Serious Injury or Death from Magnet Ingestion; Violate Mandatory Standard for Toys",
+      "detail": "This recall involves Magnetic Sensory Fidget Ball Sets. The sets come with a black zippered carrying case and include eight silicone balls in various shades of purple with six different textures. Each ball is approximately 2.2cm (0.87 in) in diameter. SKU number sl25061271077778764 is printed on the",
+      "url": "https://cpsc.gov/Recalls/2027/SHEIN-Distribution-Corporation-Recalls-Magnetic-Balls-Due-to-Risk-of-Serious-Injury-or-Death-from-Magnet-Ingestion-Violate-Mandatory-Standard-for-Toys",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-10T00:00:00",
+      "headline": "SRAM Recalls RockShox ZEB Bicycle Forks Due to Risk of Serious Injury or Death from Crash and Fall Hazards",
+      "detail": "This recall involves RockShox ZEB Ultimate, ZEB Ultimate Flight Attendant, ZEB Select+, and ZEB Select Bicycle Forks. The bicycle forks come in red or black. \u201cRockShox\u201d and \u201cZEB\u201d are printed on the forks. To determine if your bicycle fork is included in this recall, enter the fork serial number in t",
+      "url": "https://cpsc.gov/Recalls/2027/SRAM-Recalls-RockShox-ZEB-Bicycle-Forks-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-and-Fall-Hazards",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-10T00:00:00",
+      "headline": "The T-Shirt Guys Recalls Squishy Toys Due to Risk of Serious Injury or Death from Water Bead Ingestion; Violate Mandatory Standard for Toys",
+      "detail": "This recall involves two different rainbow mystery squishy bun toy models. Both TC-613 and 02176-7 models were sold in multiple translucent colors, containing glitter and water beads, have a cartoon face and came in a tan plastic container shaped like a bamboo bun steamer. For model TC-613, \u201cGlow in",
+      "url": "https://cpsc.gov/Recalls/2027/The-T-Shirt-Guys-Recalls-Squishy-Toys-Due-to-Risk-of-Serious-Injury-or-Death-from-Water-Bead-Ingestion-Violate-Mandatory-Standard-for-Toys",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-10T00:00:00",
+      "headline": "Trek Bicycle Recalls Marlin Bicycles Due to Risk of Serious Injury from Fall Hazard",
+      "detail": "This recall involves certain model year 2026 and 2027 Trek Marlin 4, 5, 6, and 7 bicycles. The bicycles come in multiple colors. \u201cTrek\u201d is printed on the downtube and \u201cMarlin\u201d is printed on the top tube of the bicycles. To determine if your bicycle is included in this recall, enter the bicycle seria",
+      "url": "https://cpsc.gov/Recalls/2027/Trek-Bicycle-Recalls-Marlin-Bicycles-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
       "tags": []
     },
     {
       "source": "Marler Blog (food safety plaintiff bar)",
-      "date": "2026-12-03",
-      "headline": "FDA Posted Its Report on the Trader Joe\u2019s Chicken Wrap\u00a0E. coli\u00a0O157:H7 Outbreak: 51 Sick, 10 Hospitalized, One Kidney Failure, the Brand Blacked Out, and Even the Number of States Redacted.",
-      "detail": "<figure class=\"wp-block-image aligncenter size-full\" style=\"height: auto; height: auto;\"><img alt=\"\" class=\"wp-image-49642\" height=\"554\" src=\"https://www.marlerblog.com/files/2026/12/TraderJoes.png\" style=\"height: auto; height: auto;\" width=\"554\" /></figure>\n<p class=\"wp-block-paragraph\">On December",
-      "url": "https://www.marlerblog.com/case-news/fda-posted-its-report-on-the-trader-joes-chicken-wrap-e-coli-o157h7-outbreak-51-sick-10-hospitalized-one-kidney-failure-the-brand-blacked-out-and-even-the-number-of-states-re/",
+      "date": "2026-12-10",
+      "headline": "The 2027 Food Safety Leadership Award Goes to President Trump, and So Does the Name",
+      "detail": "<figure class=\"wp-block-image aligncenter size-large\" style=\"height: auto; height: auto;\"><img alt=\"\" class=\"wp-image-49687\" height=\"452\" src=\"https://www.marlerblog.com/files/2026/12/Food-Safety-Leadership-Award-2027-640x452.jpg\" style=\"height: auto; height: auto;\" width=\"640\" /></figure>\n<p class=",
+      "url": "https://www.marlerblog.com/case-news/the-2027-food-safety-leadership-award-goes-to-president-trump-and-so-does-the-name/",
+      "tags": [
+        "whistleblower"
+      ]
+    },
+    {
+      "source": "Marler Blog (food safety plaintiff bar)",
+      "date": "2026-12-10",
+      "headline": "FDA\u2019s\u00a0E. coli\u00a0O145:H28 Outbreak Grew From 35 to 44 Sick in a Week, and Inspectors Are Now at a Facility. Still No Food, No States, No Hospital Count and No CDC Notice, While CDC\u2019s Own\u00a0E. coli\u00a0Tally Went Down.",
+      "detail": "<figure class=\"wp-block-image aligncenter size-large\" style=\"height: auto; height: auto;\"><img alt=\"\" class=\"wp-image-44841\" height=\"359\" src=\"https://www.marlerblog.com/files/2025/10/u1272729531_Oregon_E._coli_-ar_169_-v_7_5122272f-ab81-4d65-9d14-ecc4b0c3a64a_2-640x359.png\" style=\"height: auto; hei",
+      "url": "https://www.marlerblog.com/case-news/fdas-e-coli-o145h28-outbreak-grew-from-35-to-44-sick-in-a-week-and-inspectors-are-now-at-a-facility-still-no-food-no-states-no-hospital-count-and-no-cdc-notice-while-cdc/",
       "tags": [
         "multi-state",
         "fatality-linked"
@@ -275,1051 +452,538 @@
     },
     {
       "source": "Marler Blog (food safety plaintiff bar)",
-      "date": "2026-12-03",
-      "headline": "FDA Adds a 35-Case E. coli O145:H28 Outbreak, the Largest on Record in the U.S., With No Food Named. CDC Has Not Touched Its Outbreak Page Since November 25. Here Is Where Things Stand.",
-      "detail": "<figure class=\"wp-block-image aligncenter size-large\" style=\"height: auto; height: auto;\"><img alt=\"\" class=\"wp-image-49639\" height=\"359\" src=\"https://www.marlerblog.com/files/2026/12/bmarler_A_government_outbreak_report_lying_on_a_dark_wooden_k_4becf90d-f66b-499c-8e4e-2859bac2a283_3-640x359.png\" st",
-      "url": "https://www.marlerblog.com/case-news/fda-adds-a-35-case-e-coli-o145h28-outbreak-the-largest-on-record-in-the-u-s-with-no-food-named-cdc-has-not-touched-its-outbreak-page-since-november-25-here-is-where-things-stand/",
+      "date": "2026-12-10",
+      "headline": "Ultraprocessed Foods: A Harvard Expert Says Skip the New Definition and Enforce the 1958 Law. A Food Safety Lawyer Agrees.",
+      "detail": "<figure class=\"wp-block-image aligncenter size-large\" style=\"height: auto; height: auto;\"><img alt=\"\" class=\"wp-image-49676\" height=\"359\" src=\"https://www.marlerblog.com/files/2026/12/bmarler_editorial_photograph_long_supermarket_aisle_of_bright_be867299-7fc4-4dd0-9bf9-8dec7c6e494e_0-640x359.png\" st",
+      "url": "https://www.marlerblog.com/case-news/ultraprocessed-foods-a-harvard-expert-says-skip-the-new-definition-and-enforce-the-1958-law-a-food-safety-lawyer-agrees/",
+      "tags": []
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-10",
+      "headline": "$131.5M DoorDash unpaid wages regulatory settlement",
+      "detail": "<p>Eligible DoorDash delivery workers in New York City will receive payments for unpaid wages; no claim form is needed. Choose e-payment by Jan. 27, 2027.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/131-5m-doordash-unpaid-wages-regulat",
+      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/131-5m-doordash-unpaid-wages-regulatory-settlement/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-10",
+      "headline": "$2M UI Community HomeCare data breach class action settlement",
+      "detail": "<p>The UI Community HomeCare data breach settlement offers up to $2,000 for documented losses, a pro rata payment and credit monitoring. File by Jan. 24, 2027.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2m-ui-community-homecare-data-b",
+      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2m-ui-community-homecare-data-breach-class-action-settlement/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-10",
+      "headline": "Volkswagen class action lawsuit claims MIB3 system failures create driving safety risks",
+      "detail": "<p>Volkswagen is facing a new class action lawsuit alleging the company sold vehicles with defective MIB3 infotainment systems that can fail during ordinary use, including while drivers are on the road.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/volkswagen-class-action-lawsuit-claims-mib3-system-failures-create-driving-safety-risks/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-10",
+      "headline": "Class action lawsuit accuses Bass Pro Shops, six gunmakers of price fixing",
+      "detail": "<p>A class action lawsuit accuses Bass Pro Shops and six major firearm manufacturers of conspiring to limit price competition and inflate firearm prices for consumers.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/class-action-lawsuit-accuses-bass-p",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/class-action-lawsuit-accuses-bass-pro-shops-six-gunmakers-of-price-fixing/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-10",
+      "headline": "DuPont, Chemours, Corteva face 2027 bellwether trials over PFAS cancer claims",
+      "detail": "<p>U.S. District Judge Richard Gergel set trial dates on Dec. 3 in five bellwether cases accusing DuPont, Chemours and Corteva of causing cancer through drinking water contaminated with PFAS from firefighting foam.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/l",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/dupont-chemours-corteva-face-2027-bellwether-trials-over-pfas-cancer-claims/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-10",
+      "headline": "Post Consumer Brands recalls multiple cereal products over choking hazard",
+      "detail": "<p>Post Consumer Brands is recalling select cereal products due to concerns over a potential choking hazard. The Post cereal recall affects a range of cereal brands distributed nationwide, including Puerto Rico.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/laws",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/post-consumer-brands-recalls-multiple-cereal-products-over-choking-hazard/",
       "tags": [
         "multi-state",
-        "fatality-linked"
-      ]
-    },
-    {
-      "source": "Top Class Actions",
-      "date": "2026-12-03",
-      "headline": "$5.25M Upgrade website tracking class action settlement",
-      "detail": "<p>The Upgrade class action settlement benefits U.S. residents who created an Upgrade account and submitted an application between Feb. 1, 2024, and Oct. 30, 2026.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/5-25m-upgrade-website-track",
-      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/5-25m-upgrade-website-tracking-class-action-settlement/",
-      "tags": [
-        "class-action"
-      ]
-    },
-    {
-      "source": "Top Class Actions",
-      "date": "2026-12-03",
-      "headline": "Bath Fitter data breach class action settlement",
-      "detail": "<p>Bath Fitter employees affected by two data breaches may claim up to $4,610 or an estimated $75 cash payment, along with two years of credit monitoring.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/bath-fitter-data-breach-class-action",
-      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/bath-fitter-data-breach-class-action-settlement/",
-      "tags": [
-        "class-action"
-      ]
-    },
-    {
-      "source": "Top Class Actions",
-      "date": "2026-12-03",
-      "headline": "Beats headphone class action lawsuit claims Android users misled about compatibility",
-      "detail": "<p>Beats and Apple are facing a class action lawsuit claiming the companies misled consumers about whether three Beats headphone products fully work with Android devices.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/beats-headphone-class-action-law",
-      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/beats-headphone-class-action-lawsuit-claims-android-users-misled-about-compatibility/",
-      "tags": [
-        "class-action",
-        "WATCHLIST:Apple"
-      ]
-    },
-    {
-      "source": "Top Class Actions",
-      "date": "2026-12-03",
-      "headline": "UnitedHealthcare faces class action lawsuit over unwanted prerecorded calls",
-      "detail": "<p>A California man claims UnitedHealthcare repeatedly left prerecorded voice messages on his cellphone, even though the calls were meant for someone else.\u00a0... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/unitedhealthcare-faces-class-action-lawsuit-ov",
-      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/unitedhealthcare-faces-class-action-lawsuit-over-unwanted-prerecorded-calls/",
-      "tags": [
-        "class-action"
-      ]
-    },
-    {
-      "source": "Top Class Actions",
-      "date": "2026-12-03",
-      "headline": "Nitrous oxide lawsuit investigation: Severe injury and wrongful death claims",
-      "detail": "<p>Injured after using nitrous oxide or by someone using it? Learn about the nitrous oxide lawsuit, who may qualify and how to request a free case evaluation.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/investigations/nitrous-oxide-injury-lawsuit/\">Read More</",
-      "url": "https://topclassactions.com/lawsuit-settlements/investigations/nitrous-oxide-injury-lawsuit/",
-      "tags": [
-        "class-action",
-        "fatality-linked"
-      ]
-    },
-    {
-      "source": "Top Class Actions",
-      "date": "2026-12-03",
-      "headline": "Class action lawsuit claims CoverGirl makeup products contain heavy metals",
-      "detail": "<p>Coty is facing a class action lawsuit alleging it falsely marketed CoverGirl Clean Invisible pressed and loose powders as \u201cclean\u201d while failing to disclose they contained lead and arsenic.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/class-actio",
-      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/class-action-lawsuit-claims-covergirl-makeup-products-contain-heavy-metals/",
-      "tags": [
-        "class-action"
-      ]
-    },
-    {
-      "source": "Top Class Actions",
-      "date": "2026-12-03",
-      "headline": "KIND recalls one granola variety over potential undeclared peanut allergen",
-      "detail": "<p>Mars is recalling its KIND Oats &#038; Honey with Toasted Coconut Granola due to the potential presence of undeclared peanuts, which could trigger severe allergic reactions in sensitive individuals.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/k",
-      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/kind-recalls-one-granola-variety-over-potential-undeclared-peanut-allergen/",
-      "tags": [
         "class-action"
       ]
     },
     {
       "source": "FDA Food Recall",
-      "date": "2026-12-02",
-      "headline": "NATURAL FOOD INGREDIENTS INC \u2014 Class I recall (CA)",
-      "detail": "Organic Date Powder positive for Salmonella",
+      "date": "2026-12-09",
+      "headline": "The H.T. Hackney Company \u2014 Class II recall (IN)",
+      "detail": "Foreign object: potential metal shavings",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
       "source": "FDA Food Recall",
-      "date": "2026-12-02",
-      "headline": "Ana Salazar Modela Tu Cuerpo \u2014 Class I recall (FL)",
-      "detail": "Lipofit Extreme 2.0 Fat Burner contains fluoxetine in the daytime (am) tablets and 2,4-dinitrophenol in the nighttime (pm) tablets not listed on the product label.",
+      "date": "2026-12-09",
+      "headline": "SK Food Group \u2014 Class I recall (AZ)",
+      "detail": "Product contains biscuits that were recalled by the supplier due to potential Listeria monocytogenes contamination",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
       "source": "FDA Food Recall",
-      "date": "2026-12-02",
-      "headline": "Salazar Tortilleria, LLC \u2014 Class II recall (CO)",
-      "detail": "The ingredients statement declares flour but not wheat.",
+      "date": "2026-12-09",
+      "headline": "Van-Lang Enterprises, Inc. \u2014 Class II recall (IL)",
+      "detail": "Potential listeria monocytogenes contamination",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
       "source": "FDA Food Recall",
-      "date": "2026-12-02",
-      "headline": "REPUBLIC OF TEA \u2014 Class II recall (IL)",
-      "detail": "May contain Cranberry Spice Hibiscus herbal tea instead of the tea blend labeled on the tin.  This packaging error means the tea name and ingredient statement on the affected tins do not accurately describe the tea inside. The herbal tea that could be in the tin contains hibiscus, cinnamon, ginger, ",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": [
-        "WATCHLIST:Apple"
-      ]
-    },
-    {
-      "source": "FDA Food Recall",
-      "date": "2026-12-02",
-      "headline": "ONCE UPON A FARM PBC \u2014 Class I recall (CA)",
-      "detail": "Potential choking hazard due to product formulation.",
+      "date": "2026-12-09",
+      "headline": "SIMPLOT GLOBAL FOOD LLC \u2014 Class III recall (ID)",
+      "detail": "Product contains pesticide residues above tolerance levels (Chlorfenapyr and Lufenuron)",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
       "source": "FDA Food Recall",
-      "date": "2026-12-02",
-      "headline": "ONCE UPON A FARM PBC \u2014 Class I recall (CA)",
-      "detail": "Potential choking hazard due to product formulation.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": [
-        "WATCHLIST:Apple"
-      ]
-    },
-    {
-      "source": "FDA Food Recall",
-      "date": "2026-12-02",
-      "headline": "Ethel's Bakery, LLC \u2014 Class II recall (MI)",
-      "detail": "Undeclared soy lecithin",
+      "date": "2026-12-09",
+      "headline": "Family Farmstead Dairy, LLC \u2014 Class II recall (NY)",
+      "detail": "Product may be contaminated with Listeria monocytogenes.",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
       "source": "FDA Food Recall",
-      "date": "2026-12-02",
-      "headline": "ONCE UPON A FARM PBC \u2014 Class I recall (CA)",
-      "detail": "Potential choking hazard due to product formulation.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": [
-        "WATCHLIST:Apple"
-      ]
-    },
-    {
-      "source": "FDA Food Recall",
-      "date": "2026-12-02",
-      "headline": "ONCE UPON A FARM PBC \u2014 Class I recall (CA)",
-      "detail": "Potential choking hazard due to product formulation.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": [
-        "WATCHLIST:Apple"
-      ]
-    },
-    {
-      "source": "FDA Food Recall",
-      "date": "2026-12-02",
-      "headline": "ALDI INC. \u2014 Class II recall (IL)",
-      "detail": "Product was exposed to temperatures that may allow growth of pathogens including Clostridium botulinum",
+      "date": "2026-12-09",
+      "headline": "Advanced Nutritional Supplements LLC \u2014 Not Yet Classified recall (PA)",
+      "detail": "Product  contains 1,4-dimethylamylamine, or DMAA, not listed on the product label",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
       "source": "FDA Food Recall",
-      "date": "2026-12-02",
-      "headline": "Gear Isle \u2014 Class I recall (CA)",
-      "detail": "FDA analysis has found the product to be tainted with tadalafil.",
+      "date": "2026-12-09",
+      "headline": "Pioneer Frozen Foods, LLC \u2014 Class I recall (TX)",
+      "detail": "Potential to be contaminated with Listeria monocytogenes",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
       "source": "FDA Food Recall",
-      "date": "2026-12-02",
-      "headline": "ONCE UPON A FARM PBC \u2014 Class I recall (CA)",
-      "detail": "Potential choking hazard due to product formulation.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": [
-        "WATCHLIST:Apple"
-      ]
-    },
-    {
-      "source": "FDA Food Recall",
-      "date": "2026-12-02",
-      "headline": "ONCE UPON A FARM PBC \u2014 Class I recall (CA)",
-      "detail": "Potential choking hazard due to product formulation.",
+      "date": "2026-12-09",
+      "headline": "Armanino Foods of Distinction, Inc. \u2014 Class I recall (CA)",
+      "detail": "Undeclared tree nuts (pine nuts).",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
       "source": "FDA Food Recall",
-      "date": "2026-12-02",
-      "headline": "ONCE UPON A FARM PBC \u2014 Class I recall (CA)",
-      "detail": "Potential choking hazard due to product formulation.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": [
-        "WATCHLIST:Apple"
-      ]
-    },
-    {
-      "source": "FDA Food Recall",
-      "date": "2026-12-02",
-      "headline": "ONCE UPON A FARM PBC \u2014 Class I recall (CA)",
-      "detail": "Potential choking hazard due to product formulation.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": [
-        "WATCHLIST:Apple"
-      ]
-    },
-    {
-      "source": "FDA Food Recall",
-      "date": "2026-12-02",
-      "headline": "ALDI INC. \u2014 Class II recall (IL)",
-      "detail": "Product was exposed to temperatures that may allow growth of pathogens including Clostridium botulinum",
+      "date": "2026-12-09",
+      "headline": "Buddy's Kitchen Inc \u2014 Class I recall (MN)",
+      "detail": "Potential Listeria monocytogenes contamination.",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
       "source": "FDA Drug Recall",
-      "date": "2026-12-02",
-      "headline": "Breckenridge Pharmaceutical, Inc. \u2014 Class II recall (NJ)",
-      "detail": "Presence of Foreign Substance: metal contamination identified as austenitic stainless steel",
+      "date": "2026-12-09",
+      "headline": "Evaric Pharmaceuticals Inc. \u2014 Class II recall (NY)",
+      "detail": "Discoloration:Four market complaints received concerning unusual tablet appearance, including light-yellow tablets with lighter-colored spots and discoloration.",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
       "source": "FDA Drug Recall",
-      "date": "2026-12-02",
-      "headline": "American Health Packaging \u2014 Class II recall (OH)",
-      "detail": "Defective Container: card seal defects (weak/nonexistent seals), leading to the tablets falling out of their cavities.",
+      "date": "2026-12-09",
+      "headline": "GLENMARK PHARMACEUTICALS INC \u2014 Not Yet Classified recall (NJ)",
+      "detail": "Defective Container: Glass ampul shatters when being opened.",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Diversatek Healthcare \u2014 Class II recall (WI)",
-      "detail": "Guidewires from the affected lots are more flexible than expected.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "SALUDA MEDICAL PTY. LTD. \u2014 Class II recall ()",
-      "detail": "Product may have short circuits which lead to inability to charge or unintended stimulation during charging.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Hologic Inc \u2014 Class II recall (DE)",
-      "detail": "The potential risk of sudden, unexpected freefall due to significant wear on the vertical lift nut of the C-Arm assembly on affected systems.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Prismatik Dentalcraft, Inc. \u2014 Class II recall (CA)",
-      "detail": "Due to incorrectly packaging titanium screw into a prosthetic rehabilitation kit.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "3-D Matrix, Inc. \u2014 Class II recall (MA)",
-      "detail": "The instruction for use was missing additions FDA requested during the final interactive review of the premarket submission.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "General Medical Merate S.p.A. \u2014 Class II recall ()",
-      "detail": "GMM's Discovery RF180GMM equipped with Thales RF or FL4 detectors, system software does not display the air kerma rate (AKR) when the device is operated in a specific setting using detector's Logical Mode 11 at an image acquisition frequency greater than six images per second.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "INTELERAD MEDICAL SYSTEMS INCORPORATED \u2014 Class II recall ()",
-      "detail": "Two issues affect certain versions of the software: 1. Incomplete study duplication, and 2. Incomplete image archival. Either issue could result in a reader acting on an incomplete examination, which could result in misdiagnosis, delay in diagnosis or treatment, or require additional imaging.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Pulmodyne Inc. \u2014 Class I recall (IN)",
-      "detail": "Soft connectors may disconnect from the tube resulting in a loss of ventilation or compromised ventilation.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Medline Industries, LP \u2014 Class II recall (IL)",
-      "detail": "Medical procedure kits contain reprocessed components which were recall subsequent to the distribution of the kits.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "INTELERAD MEDICAL SYSTEMS INCORPORATED \u2014 Class II recall ()",
-      "detail": "Software issue which may delete studies outside of defined deletion criteria",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Beta Bionics, Inc. \u2014 Class II recall (CA)",
-      "detail": "Certain iLet Bionic Pancreas firmware versions have a software defect that impacts an internal dose counter of the insulin pump after approximately 7 11 months of use and causes the device to stop delivering insulin. When this occurs, the pump becomes unresponsive and, after 30 minutes, triggers an ",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Medline Industries, LP \u2014 Class II recall (IL)",
-      "detail": "Kits contain recalled ICU Medical IV Tubing Set Drip Chambers. Drip chambers may exhibit discoloration that is not expected to affect device safety, performance, or intended use. In some cases, user may elect to replace discolored product before use, which could result in delay to therapy.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "ARROW INTERNATIONAL, LLC \u2014 Class I recall (NC)",
-      "detail": "Intravascular, peripheral, central catheters and guidewires have hydrophilic coated spring wire guide components with coating that may swell inconsistently when hydrated with saline leading to coating clumping and potential for detachment, which may lead to particle release into the blood stream, wh",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "ARROW INTERNATIONAL, LLC \u2014 Class I recall (NC)",
-      "detail": "Intravascular, peripheral, central catheters and guidewires have hydrophilic coated spring wire guide components with coating that may swell inconsistently when hydrated with saline leading to coating clumping and potential for detachment, which may lead to particle release into the blood stream, wh",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Maquet Cardiopulmonary Gmbh \u2014 Class II recall ()",
-      "detail": "An issue can cause the device to stop charging  the battery after the battery operation mode has  been utilized. Further investigation identified a  software problem.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Medline Industries, LP \u2014 Class II recall (IL)",
-      "detail": "Kits contain recalled ICU Medical IV Tubing Set Drip Chambers. Drip chambers may exhibit discoloration that is not expected to affect device safety, performance, or intended use. In some cases, user may elect to replace discolored product before use, which could result in delay to therapy.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Philips Healthcare (Suzhou) Co., Ltd. \u2014 Class II recall ()",
-      "detail": "Philips has identified software issues on Philips Incisive CT system with software V4.5 and/or VS.0 that  could affect the Precise Position function and/or Bolus Tracking exam of your CT system{s).",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Pulmodyne Inc. \u2014 Class I recall (IN)",
-      "detail": "Soft connectors may disconnect from the tube resulting in a loss of ventilation or compromised ventilation.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Abbott Diabetes Care, Inc. \u2014 Class I recall (CA)",
-      "detail": "Due to two issues: 1. Security vulnerability issue. 2. Extended Signal Loss - users may experience extended signal loss, meaning their sensor loses connection with the app and does not reconnect.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Maquet Cardiopulmonary Gmbh \u2014 Class II recall ()",
-      "detail": "An issue can cause the device to stop charging  the battery after the battery operation mode has  been utilized. Further investigation identified a  software problem.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Hologic Inc \u2014 Class II recall (DE)",
-      "detail": "The potential risk of sudden, unexpected freefall due to significant wear on the vertical lift nut of the C-Arm assembly on affected systems.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Pulmodyne Inc. \u2014 Class I recall (IN)",
-      "detail": "Soft connectors may disconnect from the tube resulting in a loss of ventilation or compromised ventilation.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Medline Industries, LP \u2014 Class II recall (IL)",
-      "detail": "Product did not undergo the required sterilization.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Boston Scientific Corporation \u2014 Class II recall (MN)",
-      "detail": "IFU updates in response to reports of air embolism events and reports of repeated flushing to restore image quality while the catheter was positioned within the patient. Intravascular air may cause air embolism, resulting in clinical consequences of varying severity, including ST-segment changes, re",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Boston Scientific Corporation \u2014 Class II recall (MN)",
-      "detail": "IFU updates in response to reports of air embolism events and reports of repeated flushing to restore image quality while the catheter was positioned within the patient. Intravascular air may cause air embolism, resulting in clinical consequences of varying severity, including ST-segment changes, re",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "ARROW INTERNATIONAL, LLC \u2014 Class I recall (NC)",
-      "detail": "Intravascular, peripheral, central catheters and guidewires have hydrophilic coated spring wire guide components with coating that may swell inconsistently when hydrated with saline leading to coating clumping and potential for detachment, which may lead to particle release into the blood stream, wh",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Inpeco S.A. \u2014 Class II recall ()",
-      "detail": "Certain power cables used in the system may have loose electrical connections due to screws or terminals that were not tightened to the required level. This could affect one or more of the cable's internal wires, and may result in the system malfunctioning, causing delays in sample processing or pot",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Maquet Cardiopulmonary Gmbh \u2014 Class II recall ()",
-      "detail": "An issue can cause the device to stop charging  the battery after the battery operation mode has  been utilized. Further investigation identified a  software problem.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "ConvaTec, Inc \u2014 Class II recall (NC)",
-      "detail": "Due to quality issue involving presence of foreign material in product.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Medline Industries, LP \u2014 Class I recall (IL)",
-      "detail": "All beds and their associated pendants, accessories, replacement parts, and bed-containing order packages are being removed from the market. This is related to previously identified issues: 1. electrical system safety risks that may result in fire, and 2. entrapment risk from the use of any bed acce",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Boston Scientific Corporation \u2014 Class II recall (MN)",
-      "detail": "IFU updates in response to reports of air embolism events and reports of repeated flushing to restore image quality while the catheter was positioned within the patient. Intravascular air may cause air embolism, resulting in clinical consequences of varying severity, including ST-segment changes, re",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Medline Industries, LP \u2014 Class II recall (IL)",
-      "detail": "Neonatal and infant heated wire breathing circuits may experience sporadic failure. The heated wire connector (pigtail) at the humidifier may exhibit discoloration, melting, smoke, burning odor, or other signs of localized thermal damage.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "GE Medical Systems, LLC \u2014 Class II recall (WI)",
-      "detail": "During use of certain service tools (Detailed Calibration, Geometry Calibration, Phantom Centering, or Detector Performance), a sequence of events including scan aborts and pressing the  Setup  button, may allow initiation of X-ray scan without a physical press of the  Start Scan  button.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Physio-Control, Inc. \u2014 Class II recall (WA)",
-      "detail": "Due to certain printer and modem access port connectors not being fully seated within the rear housing assembly which may compromise the environmental seal and potentially reduce the device's ability to prevent ingress of water or dust and may impact product performance.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Abbott Point Of Care Inc. \u2014 Class II recall (NJ)",
-      "detail": "Variability associated with a component used during reagent manufacturing which may result in falsely  elevated cardiac troponin I results which may lead to unnecessary clinical intervention (e.g.  cardiac catheterization without true evidence of myocardial injury).",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Paragon 28, Inc. \u2014 Class II recall (CO)",
-      "detail": "Suture Anchor system  lacks pre-tied knot which could result in the anchor assembly not properly holding tension.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": [
-        "WATCHLIST:Apple"
-      ]
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Coloplast Manufacturing US, LLC \u2014 Class II recall (MN)",
-      "detail": "One lot of kits is mislabeled. The expiration date on the outer box is later than the expiration date of the individually packaged mesh component.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Medline Industries, LP \u2014 Class I recall (IL)",
-      "detail": "All beds and their associated pendants, accessories, replacement parts, and bed-containing order packages are being removed from the market. This is related to previously identified issues: 1. electrical system safety risks that may result in fire, and 2. entrapment risk from the use of any bed acce",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Medline Industries, LP \u2014 Class II recall (IL)",
-      "detail": "Kits contain recalled ICU Medical IV Tubing Set Drip Chambers. Drip chambers may exhibit discoloration that is not expected to affect device safety, performance, or intended use. In some cases, user may elect to replace discolored product before use, which could result in delay to therapy.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Medline Industries, LP \u2014 Class I recall (IL)",
-      "detail": "All beds and their associated pendants, accessories, replacement parts, and bed-containing order packages are being removed from the market. This is related to previously identified issues: 1. electrical system safety risks that may result in fire, and 2. entrapment risk from the use of any bed acce",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Boston Scientific Corporation \u2014 Class II recall (MN)",
-      "detail": "IFU updates in response to reports of air embolism events and reports of repeated flushing to restore image quality while the catheter was positioned within the patient. Intravascular air may cause air embolism, resulting in clinical consequences of varying severity, including ST-segment changes, re",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "ARROW INTERNATIONAL, LLC \u2014 Class I recall (NC)",
-      "detail": "Intravascular, peripheral, central catheters and guidewires have hydrophilic coated spring wire guide components with coating that may swell inconsistently when hydrated with saline leading to coating clumping and potential for detachment, which may lead to particle release into the blood stream, wh",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Implant Direct Sybron Manufacturing LLC \u2014 Class II recall (CA)",
-      "detail": "Dental implant were manufacture out of specification and could potentially fracture due to excessive bending force or high insertion torque during placement.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Boston Scientific Corporation \u2014 Class II recall (MN)",
-      "detail": "IFU updates in response to reports of air embolism events and reports of repeated flushing to restore image quality while the catheter was positioned within the patient. Intravascular air may cause air embolism, resulting in clinical consequences of varying severity, including ST-segment changes, re",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Medline Industries, LP \u2014 Class II recall (IL)",
-      "detail": "Medical procedure kits contain reprocessed components which were recall subsequent to the distribution of the kits.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "DePuy Orthopaedics, Inc. \u2014 Class II recall (MA)",
-      "detail": "Size 4 implants incorrectly labeled as Size 5N on the outer boxes. If the issue is detected prior to implantation, it may result in a minor surgical delay. Implantation of an oversized device may lead to bone damage, loosening, or poor joint mechanics.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Abbott Diabetes Care, Inc. \u2014 Class I recall (CA)",
-      "detail": "Due to two issues: 1. Security vulnerability issue. 2. Extended Signal Loss - users may experience extended signal loss, meaning their sensor loses connection with the app and does not reconnect.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Maquet Cardiopulmonary Gmbh \u2014 Class II recall ()",
-      "detail": "An issue can cause the device to stop charging  the battery after the battery operation mode has  been utilized. Further investigation identified a  software problem.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Medline Industries, LP \u2014 Class I recall (IL)",
-      "detail": "All beds and their associated pendants, accessories, replacement parts, and bed-containing order packages are being removed from the market. This is related to previously identified issues: 1. electrical system safety risks that may result in fire, and 2. entrapment risk from the use of any bed acce",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Medline Industries, LP \u2014 Class I recall (IL)",
-      "detail": "All beds and their associated pendants, accessories, replacement parts, and bed-containing order packages are being removed from the market. This is related to previously identified issues: 1. electrical system safety risks that may result in fire, and 2. entrapment risk from the use of any bed acce",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Medline Industries, LP \u2014 Class I recall (IL)",
-      "detail": "All beds and their associated pendants, accessories, replacement parts, and bed-containing order packages are being removed from the market. This is related to previously identified issues: 1. electrical system safety risks that may result in fire, and 2. entrapment risk from the use of any bed acce",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Maquet Cardiopulmonary Gmbh \u2014 Class II recall ()",
-      "detail": "An issue can cause the device to stop charging  the battery after the battery operation mode has  been utilized. Further investigation identified a  software problem.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "LUMIBIRD INC \u2014 Class II recall (MT)",
-      "detail": "XXX",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Maine Molecular Quality Controls, Inc. \u2014 Class II recall (ME)",
-      "detail": "Some devices are mislabeled with \"Research Use Only (ROU).",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Medline Industries, LP \u2014 Class II recall (IL)",
-      "detail": "Kits contain recalled ICU Medical IV Tubing Set Drip Chambers. Drip chambers may exhibit discoloration that is not expected to affect device safety, performance, or intended use. In some cases, user may elect to replace discolored product before use, which could result in delay to therapy.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "ARROW INTERNATIONAL, LLC \u2014 Class I recall (NC)",
-      "detail": "Intravascular, peripheral, central catheters and guidewires have hydrophilic coated spring wire guide components with coating that may swell inconsistently when hydrated with saline leading to coating clumping and potential for detachment, which may lead to particle release into the blood stream, wh",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Medtronic Inc \u2014 Class II recall (MN)",
-      "detail": "Observed increase in rate of partial stent deployments. Potential harms associated with partial stent deployment include increased procedural time, secondary endovascular procedure, surgical conversion, embolism, occlusion/ischemia, vessel perforation, rupture, and blood loss.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Diversatek Healthcare \u2014 Class II recall (WI)",
-      "detail": "Guidewires from the affected lots are more flexible than expected.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Bard Peripheral Vascular Inc \u2014 Class II recall (AZ)",
-      "detail": "Vacuum bottles, drainage kits, and catheter starter kits may have packaging defects compromising sterile barrier integrity.",
-      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
-      "tags": []
-    },
-    {
-      "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Boston Scientific Corporation \u2014 Class II recall (MN)",
-      "detail": "IFU updates in response to reports of air embolism events and reports of repeated flushing to restore image quality while the catheter was positioned within the patient. Intravascular air may cause air embolism, resulting in clinical consequences of varying severity, including ST-segment changes, re",
+      "source": "FDA Drug Recall",
+      "date": "2026-12-09",
+      "headline": "Game Changer Products, LLC \u2014 Class I recall (FL)",
+      "detail": "Marketed Without an Approved NDA/ANDA: Tainted with sildenafil and acetaminophen.",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
       "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Fisher Diagnostics \u2014 Class II recall (VA)",
-      "detail": "The ammonia reference standard used to manufacture the Infinity Ammonia Reagent was assigned an incorrect concentration, resulting in a low bias of approximately 6% to 15%. This low bias could lead to incorrect patient classification, delays in treatment initiation, and/or errors in clinical treatme",
+      "date": "2026-12-09",
+      "headline": "Rayner Intraocular Lenses Limited \u2014 Class II recall (N/A)",
+      "detail": "Due to updating warning in the Intraocular Lens (IOL) injection system Instructions for Use (IFU).",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
       "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Waldemar Link GmbH & Co. KG \u2014 Class II recall ()",
-      "detail": "The packaging for a device labeled with a diameter of 12 mm contained a device with a diameter of 16 mm.",
+      "date": "2026-12-09",
+      "headline": "COMPACT MEDICAL INC. \u2014 Class I recall (IN)",
+      "detail": "A hole may develop in the bellows. If this happens, tidal volume can leak from the device instead of reaching the patient, causing inadequate ventilation and hypoxia.",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
       "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Becton Dickinson Infusion Therapy Systems, Inc. \u2014 Class II recall (UT)",
-      "detail": "Needle Safety shield for Intravenous catheter may not properly engage and allow the needles to pull through the safety shield and disconnect from the needle safety shield leaving the contaminated needle point exposed.",
+      "date": "2026-12-09",
+      "headline": "BioFire Diagnostics, LLC \u2014 Class II recall (UT)",
+      "detail": "Test for detection and identification of bacterial and yeast nucleic acids and genetic determinants associated with antimicrobial resistance have increased risk of false negative results, which may may lead to delayed recognition of pathogen or antimicrobial resistance marker, delays in appropriate:",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
       "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Fisher Diagnostics \u2014 Class II recall (VA)",
-      "detail": "The ammonia reference standard used to manufacture the Infinity Ammonia Reagent was assigned an incorrect concentration, resulting in a low bias of approximately 6% to 15%. This low bias could lead to incorrect patient classification, delays in treatment initiation, and/or errors in clinical treatme",
+      "date": "2026-12-09",
+      "headline": "Rayner Intraocular Lenses Limited \u2014 Class II recall (N/A)",
+      "detail": "Due to updating warning in the Intraocular Lens (IOL) injection system Instructions for Use (IFU).",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
       "source": "FDA Device Recall",
-      "date": "2026-12-02",
+      "date": "2026-12-09",
       "headline": "AVID Medical, Inc. \u2014 Class II recall (VA)",
-      "detail": "The honeycomb bandage within the kit was provided in its original packaging from the manufacturer instead of being removed prior to sterilization. The product may not be sterile as it was determined that the component is required to be stripped from manufacturer s packaging prior to sterilization.",
+      "detail": "Reports of open seals on the header bags for kits distributed between 7/31/2026 and 8/7/2026.The unsealed header bag compromises the sterile barrier integrity of the product and therefore the sterility of its contents.",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
       "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Medline Industries, LP \u2014 Class II recall (IL)",
-      "detail": "Kits contain recalled ICU Medical IV Tubing Set Drip Chambers. Drip chambers may exhibit discoloration that is not expected to affect device safety, performance, or intended use. In some cases, user may elect to replace discolored product before use, which could result in delay to therapy.",
+      "date": "2026-12-09",
+      "headline": "Datascope Corp. \u2014 Class I recall (NJ)",
+      "detail": "Potential issue that may cause an Autofill Failure Alarm and may prevent therapy from starting or continuing.",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
       "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Sakura Seiki Co., Ltd. Chikuma Factory \u2014 Class II recall ()",
-      "detail": "Potential for the device to overheat and shut down",
+      "date": "2026-12-09",
+      "headline": "Aerogen Ltd. \u2014 Class II recall (N/A)",
+      "detail": "CNTS syringe packs may contain incorrect ENFit enteral syringes that are incompatible with the CNTS system. In a worst case scenario, issue may lead to a delay in therapy.",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
       "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Bard Peripheral Vascular Inc \u2014 Class II recall (AZ)",
-      "detail": "Vacuum bottles, drainage kits, and catheter starter kits may have packaging defects compromising sterile barrier integrity.",
+      "date": "2026-12-09",
+      "headline": "COMPACT MEDICAL INC. \u2014 Class I recall (IN)",
+      "detail": "A hole may develop in the bellows. If this happens, tidal volume can leak from the device instead of reaching the patient, causing inadequate ventilation and hypoxia.",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
       "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Philips North America \u2014 Class III recall (MA)",
-      "detail": "Potential for the Dual IBP Adapter to fail to maintain  defibrillation protection if two non-defibrillation proof transducers are connected simultaneously.",
+      "date": "2026-12-09",
+      "headline": "AVID Medical, Inc. \u2014 Class II recall (VA)",
+      "detail": "Reports of open seals on the header bags for kits distributed between 7/31/2026 and 8/7/2026.The unsealed header bag compromises the sterile barrier integrity of the product and therefore the sterility of its contents.",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
       "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "ARROW INTERNATIONAL, LLC \u2014 Class I recall (NC)",
-      "detail": "Intravascular, peripheral, central catheters and guidewires have hydrophilic coated spring wire guide components with coating that may swell inconsistently when hydrated with saline leading to coating clumping and potential for detachment, which may lead to particle release into the blood stream, wh",
+      "date": "2026-12-09",
+      "headline": "Beaver-Visitec International, Inc. \u2014 Class II recall (MA)",
+      "detail": "Ophthalmic blades may contain an open seal  compromising sterility assurance.",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
       "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Medline Industries, LP \u2014 Class I recall (IL)",
-      "detail": "All beds and their associated pendants, accessories, replacement parts, and bed-containing order packages are being removed from the market. This is related to previously identified issues: 1. electrical system safety risks that may result in fire, and 2. entrapment risk from the use of any bed acce",
+      "date": "2026-12-09",
+      "headline": "Beaver-Visitec International, Inc. \u2014 Class II recall (MA)",
+      "detail": "Ophthalmic blades may contain an open seal  compromising sterility assurance.",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
       "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Copan Italia Srl \u2014 Class II recall ()",
-      "detail": "Lack of Pre-Market Clearance.  Several intended use statements in the product labeling have not been reviewed, approved/cleared by FDA.",
+      "date": "2026-12-09",
+      "headline": "Rayner Intraocular Lenses Limited \u2014 Class II recall (N/A)",
+      "detail": "Due to updating warning in the Intraocular Lens (IOL) injection system Instructions for Use (IFU).",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
       "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Bard Peripheral Vascular Inc \u2014 Class II recall (AZ)",
-      "detail": "Vacuum bottles, drainage kits, and catheter starter kits may have packaging defects compromising sterile barrier integrity.",
+      "date": "2026-12-09",
+      "headline": "Beaver-Visitec International, Inc. \u2014 Class II recall (MA)",
+      "detail": "Ophthalmic blades may contain an open seal  compromising sterility assurance.",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
       "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Abbott Diabetes Care, Inc. \u2014 Class I recall (CA)",
-      "detail": "Due to two issues: 1. Security vulnerability issue. 2. Extended Signal Loss - users may experience extended signal loss, meaning their sensor loses connection with the app and does not reconnect.",
+      "date": "2026-12-09",
+      "headline": "Abbott Laboratories \u2014 Class II recall (IL)",
+      "detail": "Certain GLP Centrifuge Modules containing a GLP Centrifuge updated to use R-290 (refrigerant-grade propane), were placed into service without the required CM Upgrade Kit for Coolant (ventilation system kit). Without the kit, if a propane leak occurs, propane could accumulate within the centrifuge en",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
       "source": "FDA Device Recall",
-      "date": "2026-12-02",
-      "headline": "Medline Industries, LP \u2014 Class II recall (IL)",
-      "detail": "Kits contain recalled ICU Medical IV Tubing Set Drip Chambers. Drip chambers may exhibit discoloration that is not expected to affect device safety, performance, or intended use. In some cases, user may elect to replace discolored product before use, which could result in delay to therapy.",
+      "date": "2026-12-09",
+      "headline": "Medshape, INC. \u2014 Class II recall (GA)",
+      "detail": "Due to a manufacturing issue where the wire tip may break off during implantation.",
       "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
-      "source": "Marler Blog (food safety plaintiff bar)",
-      "date": "2026-12-02",
-      "headline": "The First Federal Definition of Ultra-Processed Food Is Due Wednesday. Here Is How I Will Measure It.",
-      "detail": "<figure class=\"wp-block-image aligncenter size-large\" style=\"height: auto; height: auto;\"><img alt=\"\" class=\"wp-image-49636\" height=\"274\" src=\"https://www.marlerblog.com/files/2026/12/bmarler_editorial_photograph_of_a_grocery_aisle_of_brightly_p_29297710-018d-4c12-a1fc-46c5f6dab761_3-640x274.png\" st",
-      "url": "https://www.marlerblog.com/case-news/the-first-federal-definition-of-ultra-processed-food-is-due-wednesday-here-is-how-i-will-measure-it/",
+      "source": "FDA Device Recall",
+      "date": "2026-12-09",
+      "headline": "Medshape, INC. \u2014 Class II recall (GA)",
+      "detail": "Due to a manufacturing issue where the wire tip may break off during implantation.",
+      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
+      "tags": []
+    },
+    {
+      "source": "FDA Device Recall",
+      "date": "2026-12-09",
+      "headline": "Chirp Innovation, LLC \u2014 Class II recall (UT)",
+      "detail": "Mentstrual pad device marketed for treatment that has not been cleared or approved by the FDA.",
+      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
+      "tags": []
+    },
+    {
+      "source": "FDA Device Recall",
+      "date": "2026-12-09",
+      "headline": "Agilent Technologies Singapore (International) Pte Ltd \u2014 Class II recall (N/A)",
+      "detail": "The analyzer may experience reagent overflow, resulting in heater unit malfunction or inoperability. This could impact instrument performance and/or cause minor burns to users.",
+      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
+      "tags": []
+    },
+    {
+      "source": "FDA Device Recall",
+      "date": "2026-12-09",
+      "headline": "Chirp Innovation, LLC \u2014 Class II recall (UT)",
+      "detail": "Mentstrual pad device marketed for treatment that has not been cleared or approved by the FDA.",
+      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
+      "tags": []
+    },
+    {
+      "source": "FDA Device Recall",
+      "date": "2026-12-09",
+      "headline": "AVID Medical, Inc. \u2014 Class II recall (VA)",
+      "detail": "The kit was mislabeled with the incorrect model number.",
+      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
+      "tags": []
+    },
+    {
+      "source": "FDA Device Recall",
+      "date": "2026-12-09",
+      "headline": "Ethicon Endo Surgery,  LLC \u2014 Class II recall (PR)",
+      "detail": "Device may dearticulate during firing.",
+      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
+      "tags": []
+    },
+    {
+      "source": "FDA Device Recall",
+      "date": "2026-12-09",
+      "headline": "Agilent Technologies Singapore (International) Pte Ltd \u2014 Class II recall (N/A)",
+      "detail": "The analyzer may experience reagent overflow, resulting in heater unit malfunction or inoperability. This could impact instrument performance and/or cause minor burns to users.",
+      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
+      "tags": []
+    },
+    {
+      "source": "FDA Device Recall",
+      "date": "2026-12-09",
+      "headline": "Beaver-Visitec International, Inc. \u2014 Class II recall (MA)",
+      "detail": "Ophthalmic blades may contain an open seal  compromising sterility assurance.",
+      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
+      "tags": []
+    },
+    {
+      "source": "FDA Device Recall",
+      "date": "2026-12-09",
+      "headline": "Datascope Corp. \u2014 Class I recall (NJ)",
+      "detail": "Potential issue that may cause an Autofill Failure Alarm and may prevent therapy from starting or continuing.",
+      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
+      "tags": []
+    },
+    {
+      "source": "FDA Device Recall",
+      "date": "2026-12-09",
+      "headline": "Beaver-Visitec International, Inc. \u2014 Class II recall (MA)",
+      "detail": "Ophthalmic blades may contain an open seal  compromising sterility assurance.",
+      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
+      "tags": []
+    },
+    {
+      "source": "FDA Device Recall",
+      "date": "2026-12-09",
+      "headline": "Agilent Technologies Singapore (International) Pte Ltd \u2014 Class II recall (N/A)",
+      "detail": "The analyzer may experience reagent overflow, resulting in heater unit malfunction or inoperability. This could impact instrument performance and/or cause minor burns to users.",
+      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
+      "tags": []
+    },
+    {
+      "source": "FDA Device Recall",
+      "date": "2026-12-09",
+      "headline": "Merit Medical Systems, Inc. \u2014 Class I recall (UT)",
+      "detail": "A quality issue may result in the radiopaque tip separating from catheter tip.",
+      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
+      "tags": []
+    },
+    {
+      "source": "FDA Device Recall",
+      "date": "2026-12-09",
+      "headline": "AVID Medical, Inc. \u2014 Class II recall (VA)",
+      "detail": "The kit was mislabeled with the incorrect model number.",
+      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
+      "tags": []
+    },
+    {
+      "source": "FDA Device Recall",
+      "date": "2026-12-09",
+      "headline": "Beaver-Visitec International, Inc. \u2014 Class II recall (MA)",
+      "detail": "Ophthalmic blades may contain an open seal  compromising sterility assurance.",
+      "url": "https://www.accessdata.fda.gov/scripts/ires/index.cfm",
       "tags": []
     },
     {
       "source": "Top Class Actions",
-      "date": "2026-12-02",
-      "headline": "$11M Winix air purifier class action settlement",
-      "detail": "<p>Consumers who purchased qualifying Winix air purifiers or filters can claim up to $12 from an $11 million class action settlement by Feb. 4, 2027.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/11m-winix-air-purifier-class-action-settl",
-      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/11m-winix-air-purifier-class-action-settlement/",
+      "date": "2026-12-09",
+      "headline": "$1.2M 7Tabz addiction risk class action settlement",
+      "detail": "<p>7Tabz buyers may receive up to $185 for direct purchases or $125 for retail purchases in a settlement over addiction risk claims. Claims are due Jan. 22, 2027.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/1-2m-7tabz-addiction-risk-cl",
+      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/1-2m-7tabz-addiction-risk-class-action-settlement/",
       "tags": [
         "class-action"
       ]
     },
     {
       "source": "Top Class Actions",
-      "date": "2026-12-02",
-      "headline": "$1.9M Yuma Regional Medical Center data breach class action settlement",
-      "detail": "<p>The Yuma Regional Medical Center data breach settlement offers up to $4,000 for documented losses, a cash payment and medical monitoring. File by Feb. 1, 2027.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/1-9m-yuma-regional-medical-c",
-      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/1-9m-yuma-regional-medical-center-data-breach-class-action-settlement/",
+      "date": "2026-12-09",
+      "headline": "Urban VPN class action lawsuit alleges browser extensions secretly captured AI chats",
+      "detail": "<p>A new class action lawsuit accuses Urban Cyber Security of using its browser extensions to secretly collect users\u2019 conversations with AI chatbots and share the information for commercial use.<br />\n... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/u",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/urban-vpn-class-action-lawsuit-alleges-browser-extensions-secretly-captured-ai-chats/",
       "tags": [
         "class-action"
       ]
     },
     {
       "source": "Top Class Actions",
-      "date": "2026-12-02",
-      "headline": "Revolve class action lawsuit alleges data breach exposed 1.5M customers\u2019 info",
-      "detail": "<p>Two Revolve customers claim the fashion retailer failed to secure their payment card data and other personal information in a data breach affecting 1.5 million individuals.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/revolve-class-action-lawsui",
-      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/revolve-class-action-lawsuit-alleges-data-breach-exposed-1-5m-customers-info/",
+      "date": "2026-12-09",
+      "headline": "QVC faces two class action lawsuits claiming TCPA quiet hours violations",
+      "detail": "<p>Two new class action lawsuits claim QVC sent unsolicited marketing texts to consumers during hours when federal law bars telephone solicitations.\u00a0... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/qvc-faces-two-class-action-lawsuits-claiming-tcpa-qui",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/qvc-faces-two-class-action-lawsuits-claiming-tcpa-quiet-hours-violations/",
       "tags": [
         "class-action"
       ]
     },
     {
       "source": "Top Class Actions",
-      "date": "2026-12-02",
-      "headline": "Fashion Nova faces class action lawsuit over hundreds of alleged spam marketing texts",
-      "detail": "<p>Fashion Nova is facing a class action lawsuit alleging it sent hundreds of promotional texts without consumers\u2019 consent, violating federal telemarketing restrictions.<br />\n... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/fashion-nova-faces-class-a",
-      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/fashion-nova-faces-class-action-lawsuit-over-hundreds-of-alleged-spam-marketing-texts/",
+      "date": "2026-12-09",
+      "headline": "Bose sued after consumers claim battery pack recall is inadequate",
+      "detail": "<p>Two consumers sued Bose, claiming it sold defective battery packs for its S1 Pro and S1 Pro+ portable speaker systems without disclosing a fire hazard, then offered an inadequate remedy after recalling them.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsu",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/bose-sued-after-consumers-claim-battery-pack-recall-is-inadequate/",
       "tags": [
         "class-action"
       ]
     },
     {
       "source": "Top Class Actions",
-      "date": "2026-12-02",
-      "headline": "7-Eleven class action lawsuit alleges premium gas labels are misleading",
-      "detail": "<p>A new class action lawsuit alleges 7-Eleven misleads consumers into believing that its premium gasoline is better for their cars than regular gasoline.<br />\n... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/7-eleven-class-action-lawsuit-alleges-pre",
-      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/7-eleven-class-action-lawsuit-alleges-premium-gas-labels-are-misleading/",
+      "date": "2026-12-09",
+      "headline": "Fandango data breach class action lawsuit alleges payment data exposed",
+      "detail": "<p>A new class action lawsuit alleges the movie ticketing platform Fandango failed to protect customers\u2019 personal and financial information from cybercriminals.<br />\n... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/fandango-data-breach-class-action-l",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/fandango-data-breach-class-action-lawsuit-alleges-payment-data-exposed/",
       "tags": [
         "class-action"
       ]
     },
     {
       "source": "Top Class Actions",
-      "date": "2026-12-02",
-      "headline": "Liquid I.V. class action lawsuit alleges sugar-free drink mix contains sugar",
-      "detail": "<p>A new class action lawsuit accuses LIV and Unilever of falsely marketing Liquid I.V. Hydration Multiplier Electrolyte Drink Mix as sugar-free when it actually contains allulose, a recognized sugar.<br />\n... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-",
-      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/liquid-i-v-class-action-lawsuit-alleges-sugar-free-drink-mix-contains-sugar/",
+      "date": "2026-12-09",
+      "headline": "Honda recalls more than 810K vehicles across multiple models over Takata airbag risk",
+      "detail": "<p>Honda is recalling more than 810,000 older vehicles because of potentially dangerous Takata airbag inflators. The Takata airbag inflators could rupture due to propellant degradation, posing a serious risk to occupants.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settle",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/honda-recalls-more-than-810k-vehicles-across-multiple-models-over-takata-airbag-risk/",
       "tags": [
         "class-action"
       ]
     },
     {
-      "source": "SEC 8-K (Item 4.02: material weakness)",
-      "date": "2026-12-01",
-      "headline": "VISIUM TECHNOLOGIES, INC.  (VISM)  (CIK 0001082733) \u2014 Item 4.02 8-K referencing 'material weakness'",
-      "detail": "0001654954-26-010228",
-      "url": "https://www.sec.gov/Archives/edgar/data/1082733/000165495426010228/vism_8k.htm",
-      "tags": []
-    },
-    {
-      "source": "SEC 8-K (Item 8.01: subpoena)",
-      "date": "2026-12-01",
-      "headline": "Benchmark 2026-V25 Mortgage Trust  (CIK 0002155221) \u2014 Item 8.01 8-K referencing 'subpoena'",
-      "detail": "0001539497-26-003138",
-      "url": "https://www.sec.gov/Archives/edgar/data/2155221/000153949726003138/exh4_1-v25psa.htm",
-      "tags": []
-    },
-    {
-      "source": "SEC 8-K (Item 8.01: enforcement action)",
-      "date": "2026-12-01",
-      "headline": "Benchmark 2026-V25 Mortgage Trust  (CIK 0002155221) \u2014 Item 8.01 8-K referencing 'enforcement action'",
-      "detail": "0001539497-26-003138",
-      "url": "https://www.sec.gov/Archives/edgar/data/2155221/000153949726003138/exh4_1-v25psa.htm",
-      "tags": []
-    },
-    {
-      "source": "Marler Blog (food safety plaintiff bar)",
-      "date": "2026-12-01",
-      "headline": "A Tip of the Pen to Brett Koonse: FDA Cannot Inspect the World, Project 2027 Does Not Ask It To, and He Has Answered the One Question the Paper Left Open.",
-      "detail": "<figure class=\"wp-block-image aligncenter size-large\" style=\"height: auto; height: auto;\"><img alt=\"\" class=\"wp-image-48283\" height=\"479\" src=\"https://www.marlerblog.com/files/2026/07/bmarler_FDA_Inspections_more_realistic_photos_-ar_43_-hd_-_c56f2310-8c74-4224-a707-25de4aef5a1c_2-640x479.png\" style",
-      "url": "https://www.marlerblog.com/case-news/a-tip-of-the-pen-to-brett-koonse-fda-cannot-inspect-the-world-project-2027-does-not-ask-it-to-and-he-has-answered-the-one-question-the-paper-left-open/",
+      "source": "SEC 8-K (Item 1.05: cybersecurity incident)",
+      "date": "2026-12-08",
+      "headline": "INTERNATIONAL BANCSHARES CORP  (IBOC)  (CIK 0000315709) \u2014 Item 1.05 8-K referencing 'cybersecurity incident'",
+      "detail": "0001104659-26-135614",
+      "url": "https://www.sec.gov/Archives/edgar/data/315709/000110465926135614/iboc-20261202x8k.htm",
       "tags": []
     },
     {
       "source": "Top Class Actions",
-      "date": "2026-12-01",
-      "headline": "$2.9M RTR Financial Services robocalls class action settlement",
-      "detail": "<p>RTR Financial Services agreed to a $2.9 million settlement over prerecorded calls to cellphones. Eligible claimants can file by Jan. 19, 2027.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2-9m-rtr-financial-services-robocalls-class-a",
-      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2-9m-rtr-financial-services-robocalls-class-action-settlement/",
+      "date": "2026-12-08",
+      "headline": "New York AG backs Target workers\u2019 lawsuit appeal",
+      "detail": "<p>New York Attorney General Letitia James is urging a federal appeals court to revive a proposed class action lawsuit claiming Target fails to pay warehouse workers for the time it takes them to walk to their workstations.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-sett",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/new-york-ag-backs-target-workers-lawsuit-appeal/",
       "tags": [
         "class-action"
       ]
     },
     {
       "source": "Top Class Actions",
-      "date": "2026-12-01",
-      "headline": "Shop app and Shop.com retailer lawsuit: Did you receive misleading promotional emails after making a purchase?",
-      "detail": "<p>Did you receive promotional emails from retailers after buying from them through the Shop app or Shop.com? See if you qualify to seek compensation for deceptive marketing.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/investigations/shop-marketing-email-class",
-      "url": "https://topclassactions.com/lawsuit-settlements/investigations/shop-marketing-email-class-action-lawsuit/",
+      "date": "2026-12-08",
+      "headline": "$4.5M Retina Consultants of America data privacy class action settlement",
+      "detail": "<p>Retina Consultants of America agreed to a $4.5 million settlement over claims it shared website and portal data. Submit claims by Jan. 15, 2027.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/4-5m-retina-consultants-of-america-data-pri",
+      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/4-5m-retina-consultants-of-america-data-privacy-class-action-settlement/",
       "tags": [
         "class-action"
       ]
     },
     {
       "source": "Top Class Actions",
-      "date": "2026-12-01",
-      "headline": "Nevro data breach class action settlement",
-      "detail": "<p>Nevro Corp. agreed to a class action settlement to resolve claims it failed to protect personal information in a 2024 data breach.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/nevro-data-breach-class-action-settlement/\">Read More</a>",
-      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/nevro-data-breach-class-action-settlement/",
+      "date": "2026-12-08",
+      "headline": "Amazon return policy settlement claims still accepted as parties seek deadline extension",
+      "detail": "<p>The original Dec. 1, 2026, claim deadline for the Amazon return policy class action settlement has passed, but eligible consumers may still have an opportunity to file a claim.<br />\n... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/amazon-return-po",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/amazon-return-policy-settlement-claims-still-accepted-as-parties-seek-deadline-extension/",
       "tags": [
         "class-action"
       ]
     },
     {
       "source": "Top Class Actions",
-      "date": "2026-12-01",
-      "headline": "Ridge Wallet class action lawsuit claims \u2018Today Only\u2019 sale emails misled buyers",
-      "detail": "<p>A Washington consumer is suing Ridge Wallet, accusing the company of sending marketing emails with misleading subject lines that warn sales are about to end, even though the company already plans to extend them.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/l",
-      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/ridge-wallet-class-action-lawsuit-claims-today-only-sale-emails-misled-buyers/",
+      "date": "2026-12-08",
+      "headline": "Paragard IUD lawsuit: Do you qualify to file a claim?",
+      "detail": "<p>Did your Paragard IUD break during removal? You may qualify to pursue compensation for IUD injuries. Learn about the lawsuit and request a free case review.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/investigations/paragard-iud-lawsuit-investigation/\">Read",
+      "url": "https://topclassactions.com/lawsuit-settlements/investigations/paragard-iud-lawsuit-investigation/",
       "tags": [
         "class-action"
       ]
     },
     {
       "source": "Top Class Actions",
-      "date": "2026-12-01",
-      "headline": "Digital Marketing: The Biggest Plaintiff Marketing Lessons of 2026",
-      "detail": "<p>Explore the biggest digital marketing lessons of 2026 and what plaintiff law firms can learn about AI search, lead generation and acquisition costs.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/attorney-marketing/digital-marketing-the-biggest-plaintiff-marketing-lessons-of-2026",
-      "url": "https://topclassactions.com/attorney-marketing/digital-marketing-the-biggest-plaintiff-marketing-lessons-of-2026/",
+      "date": "2026-12-08",
+      "headline": "Chevron data breach class action lawsuit alleges workers\u2019 data exposed",
+      "detail": "<p>A Chevron class action lawsuit claims the company's cybersecurity failures exposed workers\u2019 personal information in a data breach discovered in November 2026.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/chevron-data-breach-class-action-lawsuit-",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/chevron-data-breach-class-action-lawsuit-alleges-workers-data-exposed/",
       "tags": [
         "class-action"
       ]
     },
     {
       "source": "Top Class Actions",
-      "date": "2026-12-01",
-      "headline": "Splenda sued over allegedly misleading sugar-free claims on Magic Baker Brown Sugar",
-      "detail": "<p>A new class action lawsuit accuses TC Heartland of misleading consumers by labeling Splenda Magic Baker Brown Sugar as sugar-free despite it containing allulose, a type of sugar.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/splenda-sued-over-all",
-      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/splenda-sued-over-allegedly-misleading-sugar-free-claims-on-magic-baker-brown-sugar/",
+      "date": "2026-12-08",
+      "headline": "Jeep announces recall of more than 81K Compass SUVs due to tire speed rating issue",
+      "detail": "<p>Jeep is recalling more than 81,000 Compass SUVs due to a problem with the vehicles potentially exceeding the speed rating of their tires. This defect could lead to tire failure and increase the risk of a crash.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/la",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/jeep-announces-recall-of-more-than-81k-compass-suvs-due-to-tire-speed-rating-issue/",
       "tags": [
         "class-action"
       ]
     },
     {
       "source": "Top Class Actions",
-      "date": "2026-12-01",
-      "headline": "$5M Avis class action settlement resolves 12-year traffic fine case",
-      "detail": "<p>Avis Budget Group has agreed to pay up to $5 million to resolve a nationwide class action lawsuit claiming it charged loyalty program members for traffic fines and fees without letting them contest the tickets.<br />\n... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlem",
-      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/5m-avis-class-action-settlement-resolves-12-year-traffic-fine-case/",
-      "tags": [
-        "multi-state",
-        "class-action"
-      ]
-    },
-    {
-      "source": "Top Class Actions",
-      "date": "2026-12-01",
-      "headline": "Ulta Beauty class action lawsuit claims retailer sells in-store shopper data",
-      "detail": "<p>A new class action lawsuit alleges Ulta Beauty sells information about customers who shop at its Virginia stores without first notifying them, in violation of a state data privacy law.\u00a0... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/ulta-beauty-cl",
-      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/ulta-beauty-class-action-lawsuit-claims-retailer-sells-in-store-shopper-data/",
+      "date": "2026-12-08",
+      "headline": "Ford Maverick class action lawsuit claims backup camera recall failed to fix freezing issue",
+      "detail": "<p>Two Ford Maverick owners are suing Ford, alleging it sold vehicles with a Connected Touch Radio software defect that can freeze the backup camera image while the vehicle is reversing, without disclosing the safety risk.<br />\n... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsui",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/ford-maverick-class-action-lawsuit-claims-backup-camera-recall-failed-to-fix-freezing-issue/",
       "tags": [
         "class-action"
       ]
-    },
-    {
-      "source": "CPSC Recall",
-      "date": "1999-03-24T00:00:00",
-      "headline": "CPSC, Kidde Safety Announce Recall of Carbon Monoxide Alarms",
-      "detail": "The Nighthawk models included in this recall are all models manufactured between November 8, 1998, and March 9, 1999. The manufacturing date is on the back of the unit as year, month, day. \"NIGHTHAWK\" and \"Carbon Monoxide Alarm\" are written on the front of the unit. If \"Carbon Monoxide Detector\" is ",
-      "url": "https://www.cpsc.gov/Recalls/1999/CPSC-Kidde-Safety-Announce-Recall-of-Carbon-Monoxide-Alarms",
-      "tags": []
-    },
-    {
-      "source": "CPSC Recall",
-      "date": "1999-03-18T00:00:00",
-      "headline": "CPSC, Safari Ltd. Announce Recall of Toy Puzzles",
-      "detail": "The child's wooden toy puzzle has 10 shapes. Each shape has a colorful paper laminated veneer and plastic knob handles. When the handled piece is lifted up, the name of the shape is revealed underneath. The small parts are the oval and rhombus shapes. The puzzle is labeled \u201cSHAPES...SAFARI...No.9536",
-      "url": "https://www.cpsc.gov/Recalls/1999/CPSC-Safari-Ltd-Announce-Recall-of-Toy-Puzzles",
-      "tags": []
-    },
-    {
-      "source": "CPSC Recall",
-      "date": "1999-03-17T00:00:00",
-      "headline": "CPSC, Dah Ken Industrial Co., and RST USA Announce Recall of Bicycle Front Suspension Forks",
-      "detail": "These Hi-5 and Hi-5 MOZO front suspension forks, which are used on mountain bikes, were sold in red, dark gray, purple, yellow, orange and silver colors. These forks have stickers on both fork legs reading, \"RST Hi-5\" or \"RST Hi-5 MOZO.\"",
-      "url": "https://www.cpsc.gov/Recalls/1999/CPSC-Dah-Ken-Industrial-Co-and-RST-USA-Announce-Recall-of-Bicycle-Front-Suspension-Forks",
-      "tags": []
     }
   ]
 }
