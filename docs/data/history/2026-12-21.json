@@ -1,0 +1,936 @@
+{
+  "generated_at": "2026-12-21T20:38:34.782040",
+  "window_start": "2026-12-14",
+  "window_end": "2026-12-21",
+  "total_candidates": 98,
+  "watchlist_hit_count": 1,
+  "source_counts": {
+    "CPSC Recall": 20,
+    "SEC 8-K (Item 8.01: subpoena)": 15,
+    "SEC 8-K (Item 8.01: enforcement action)": 16,
+    "Marler Blog (food safety plaintiff bar)": 10,
+    "Top Class Actions": 37
+  },
+  "errors": [
+    {
+      "source": "SEC 8-K (material weakness)",
+      "error": "500 Server Error: Internal Server Error for url: https://efts.sec.gov/LATEST/search-index?q=%22Item%204.02%22%20%22material%20weakness%22&forms=8-K&startdt=2026-12-14&enddt=2026-12-21"
+    }
+  ],
+  "candidates": [
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-21",
+      "headline": "$5M DISA Global Solutions data breach class action settlement",
+      "detail": "<p>The DISA Global Solutions data breach settlement offers up to $2,500 for documented losses, a cash payment and credit monitoring. File by Jan. 25, 2027.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/5m-disa-global-solutions-data-breach-class-action-settlement",
+      "url": "https://topclassactions.com/lawsuit-settlements/5m-disa-global-solutions-data-breach-class-action-settlement/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-21",
+      "headline": "Judge sides with Texas in TikTok lawsuit over teen app rating",
+      "detail": "<p>A Texas judge has ordered TikTok to stop presenting its app as suitable for users ages 13 and up in Apple App Store and Google Play Store listings shown to Texas consumers. The state of Texas, led by Attorney General Ken Paxton, secured the temporary injunction in its TikTok lawsuit accusing the ",
+      "url": "https://topclassactions.com/legal-news/judge-sides-with-texas-in-tiktok-lawsuit-over-teen-app-rating/",
+      "tags": [
+        "class-action",
+        "WATCHLIST:Apple"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-21",
+      "headline": "Liberty Mutual class action lawsuit claims December 2026 data breach exposed sensitive data",
+      "detail": "<p>A new class action lawsuit alleges Liberty Mutual Insurance failed to prevent a data breach that exposed sensitive customer data, including names, addresses and information about the condition of their homes and insurance claims. ... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/le",
+      "url": "https://topclassactions.com/legal-news/liberty-mutual-class-action-lawsuit-claims-december-2026-data-breach-exposed-sensitive-data/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-21",
+      "headline": "Gambling addiction lawsuit: Did online sports betting lead to significant losses?",
+      "detail": "<p>Did DraftKings or FanDuel contribute to addiction, financial loss, or self-harm in you or your child? Families nationwide may qualify for legal action.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/investigations/sports-betting-addiction-draftkings-fanduel/\">",
+      "url": "https://topclassactions.com/lawsuit-settlements/investigations/sports-betting-addiction-draftkings-fanduel/",
+      "tags": [
+        "multi-state",
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-21",
+      "headline": "Coach USA class action lawsuit alleges bus company hid bogus fuel surcharges",
+      "detail": "<p>A new class action lawsuit accuses bus company Coach USA of charging mandatory \u201cfuel surcharges\u201d during ticket purchases and misleading customers about what the fees covered.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/legal-news/coach-usa-class-action-lawsuit-alleges-bus-comp",
+      "url": "https://topclassactions.com/legal-news/coach-usa-class-action-lawsuit-alleges-bus-company-hid-bogus-fuel-surcharges/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-21",
+      "headline": "Molson Coors brewery sued for wage and hour violations in class action lawsuit",
+      "detail": "<p>A new class action lawsuit accuses Molson Coors of failing to pay hourly and other non-exempt employees at its Golden, Colorado, brewery for all wages they earned.</p>\n<p>... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/legal-news/molson-coors-brewery-sued-for-wage-and-hour-violat",
+      "url": "https://topclassactions.com/legal-news/molson-coors-brewery-sued-for-wage-and-hour-violations-in-class-action-lawsuit/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-21",
+      "headline": "Bestway recalls 651,000 above-ground pools over drowning hazard",
+      "detail": "<p>Bestway is recalling about 651,000 Bestway and Coleman-licensed above-ground pools, with an additional 20,406 units sold in Canada, due to a potential drowning hazard.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/legal-news/bestway-recalls-651000-above-ground-pools-over-drownin",
+      "url": "https://topclassactions.com/legal-news/bestway-recalls-651000-above-ground-pools-over-drowning-hazard/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Marler Blog (food safety plaintiff bar)",
+      "date": "2026-12-20",
+      "headline": "The Twelve Outbreaks of Christmas: Twelve Foodborne Illness Outbreaks of 2026 and What Would Have Prevented Each One",
+      "detail": "<figure class=\"wp-block-image aligncenter size-large\" style=\"height: auto; height: auto;\"><img alt=\"\" class=\"wp-image-49742\" height=\"482\" src=\"https://www.marlerblog.com/files/2026/12/bmarler_editorial_still_life_photograph_a_bare_winter_pear_tr_d36a67a3-49a2-4e61-83f7-541c895f8659_2-640x482.png\" st",
+      "url": "https://www.marlerblog.com/case-news/the-twelve-outbreaks-of-christmas-twelve-foodborne-illness-outbreaks-of-2026-and-what-would-have-prevented-each-one/",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "Marler Blog (food safety plaintiff bar)",
+      "date": "2026-12-20",
+      "headline": "The Biggest Food Recalls of 2026 Are on Everyone\u2019s List. Here Is What Would Have Stopped Five of Them, or Stopped Them Sooner.",
+      "detail": "<figure class=\"wp-block-image aligncenter size-large\" style=\"height: auto; height: auto;\"><img alt=\"\" class=\"wp-image-49739\" height=\"482\" src=\"https://www.marlerblog.com/files/2026/12/bmarler_editorial_photograph_a_long_paper_grocery_receipt_uns_98ffc9b7-c03f-48f1-af8d-896297c3add8_1-640x482.png\" st",
+      "url": "https://www.marlerblog.com/case-news/the-biggest-food-recalls-of-2026-are-on-everyones-list-here-is-what-would-have-stopped-five-of-them-or-stopped-them-sooner/",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "Marler Blog (food safety plaintiff bar)",
+      "date": "2026-12-20",
+      "headline": "FDA Blacked Out the Seed Supplier in Its Alfalfa Sprout Outbreak Report and Left the Lot Number In. FDA\u2019s Own Recall Database Has Listed That Lot Under the Company\u2019s Name Since September. A Redaction That Hides Nothing Still Costs the Agency Trust.",
+      "detail": "<figure class=\"wp-block-image aligncenter size-large\" style=\"height: auto; height: auto;\"><img alt=\"\" src=\"https://www.marlerblog.com/files/2026/12/508ed_e._coli_multiple_serotypes_and_salmonella_agona-alfalfa_sprouts-jul_2026-cara_id_1394.pdf\" style=\"height: auto; height: auto;\" /></figure>\n<p clas",
+      "url": "https://www.marlerblog.com/case-news/fda-blacked-out-the-seed-supplier-in-its-alfalfa-sprout-outbreak-report-and-left-the-lot-number-in-fdas-own-recall-database-has-listed-that-lot-under-the-companys-name-since-septemb/",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "Marler Blog (food safety plaintiff bar)",
+      "date": "2026-12-20",
+      "headline": "Dan Flynn Never Let the MDP Die. Neither Will I.",
+      "detail": "<figure class=\"wp-block-image aligncenter size-large\" style=\"height: auto; height: auto;\"><img alt=\"\" class=\"wp-image-49733\" height=\"359\" src=\"https://www.marlerblog.com/files/2026/12/bmarler_A_single_taut_tripwire_stretched_low_across_a_dim_emp_93748217-abb6-4877-a6c7-2c8fbed5d349_1-640x359.png\" st",
+      "url": "https://www.marlerblog.com/case-news/dan-flynn-never-let-the-mdp-die-neither-will-i/",
+      "tags": [
+        "multi-state",
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "Marler Blog (food safety plaintiff bar)",
+      "date": "2026-12-19",
+      "headline": "Food Safety Law Is Nearly 4,000 Years Old. Project 2027 could be the Next Chapter.",
+      "detail": "<figure class=\"wp-block-image aligncenter size-large\" style=\"height: auto; height: auto;\"><img alt=\"\" class=\"wp-image-49730\" height=\"359\" src=\"https://www.marlerblog.com/files/2026/12/bmarler_A_cracked_Babylonian_clay_tablet_with_cuneiform_writi_2ca8fa3b-6aa9-4d1b-9594-9edac1aa16a9_3-640x359.png\" st",
+      "url": "https://www.marlerblog.com/case-news/food-safety-law-is-nearly-4000-years-old-project-2027-could-be-the-next-chapter/",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "Marler Blog (food safety plaintiff bar)",
+      "date": "2026-12-19",
+      "headline": "Weekend Wrap-Up: CDC Closed the Oyster Outbreak at 39 Sick in 17 States and Said, for the First Time, That the Strain Is One It Has Been Watching Since September. CDC\u2019s Final\u00a0Cyclospora\u00a0Count Is 21,642, Eighteen Times Last Year, and 8,584 of Them Are Tied to No Food at All. Massachusetts Named Romaine in the Tufts\u00a0E. coli\u00a0Outbreak and Sequenced It to Other States, and Nobody Will Say Whether It Is FDA\u2019s 48-Person File. And the Justice Department Indicted Three People Over Mushroom Chocolates That Put 73 People in the Hospital in 2024.",
+      "detail": "<figure class=\"wp-block-image aligncenter size-large\" style=\"height: auto; height: auto;\"><img alt=\"\" class=\"wp-image-49104\" height=\"336\" src=\"https://www.marlerblog.com/files/2026/09/wrapup-social-link-1200x630-1-1-640x336.png\" style=\"height: auto; height: auto;\" width=\"640\" /></figure>\n<p class=\"w",
+      "url": "https://www.marlerblog.com/case-news/weekend-wrap-up-cdc-closed-the-oyster-outbreak-at-39-sick-in-17-states-and-said-for-the-first-time-that-the-strain-is-one-it-has-been-watching-since-september-cdcs-final-cyclospora/",
+      "tags": [
+        "multi-state",
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "Marler Blog (food safety plaintiff bar)",
+      "date": "2026-12-19",
+      "headline": "Credit where it is due: Mindy Brashears\u2019s first year back at FSIS",
+      "detail": "<figure class=\"wp-block-image aligncenter size-large\" style=\"height: auto; height: auto;\"><img alt=\"\" class=\"wp-image-49725\" height=\"359\" src=\"https://www.marlerblog.com/files/2026/12/bmarler_Editorial_photograph_close-up_of_a_food_safety_inspec_e7704b55-bd28-47e9-bb5f-17cfac833ef4_2-640x359.png\" st",
+      "url": "https://www.marlerblog.com/case-news/credit-where-it-is-due-mindy-brashearss-first-year-back-at-fsis/",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: subpoena)",
+      "date": "2026-12-18",
+      "headline": "BMO 2026-5C17 Mortgage Trust  (CIK 0002155223) \u2014 Item 8.01 8-K referencing 'subpoena'",
+      "detail": "0001539497-26-003383",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155223/000153949726003383/exh4_2-15yr24psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: subpoena)",
+      "date": "2026-12-18",
+      "headline": "BMO 2026-5C17 Mortgage Trust  (CIK 0002155223) \u2014 Item 8.01 8-K referencing 'subpoena'",
+      "detail": "0001539497-26-003383",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155223/000153949726003383/exh4_2-45c7psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: subpoena)",
+      "date": "2026-12-18",
+      "headline": "BMO 2026-5C17 Mortgage Trust  (CIK 0002155223) \u2014 Item 8.01 8-K referencing 'subpoena'",
+      "detail": "0001539497-26-003383",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155223/000153949726003383/exh4_2-35c16psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: subpoena)",
+      "date": "2026-12-18",
+      "headline": "BMO 2026-5C17 Mortgage Trust  (CIK 0002155223) \u2014 Item 8.01 8-K referencing 'subpoena'",
+      "detail": "0001539497-26-003383",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155223/000153949726003383/exh4_1-5c17psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: subpoena)",
+      "date": "2026-12-18",
+      "headline": "BMO 2026-5C17 Mortgage Trust  (CIK 0002155223) \u2014 Item 8.01 8-K referencing 'subpoena'",
+      "detail": "0001539497-26-003383",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155223/000153949726003383/exh4_2-2v25psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: enforcement action)",
+      "date": "2026-12-18",
+      "headline": "BMO 2026-5C17 Mortgage Trust  (CIK 0002155223) \u2014 Item 8.01 8-K referencing 'enforcement action'",
+      "detail": "0001539497-26-003383",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155223/000153949726003383/exh4_2-15yr24psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: enforcement action)",
+      "date": "2026-12-18",
+      "headline": "BMO 2026-5C17 Mortgage Trust  (CIK 0002155223) \u2014 Item 8.01 8-K referencing 'enforcement action'",
+      "detail": "0001539497-26-003383",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155223/000153949726003383/exh4_2-45c7psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: enforcement action)",
+      "date": "2026-12-18",
+      "headline": "BMO 2026-5C17 Mortgage Trust  (CIK 0002155223) \u2014 Item 8.01 8-K referencing 'enforcement action'",
+      "detail": "0001539497-26-003383",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155223/000153949726003383/exh4_1-5c17psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: enforcement action)",
+      "date": "2026-12-18",
+      "headline": "BMO 2026-5C17 Mortgage Trust  (CIK 0002155223) \u2014 Item 8.01 8-K referencing 'enforcement action'",
+      "detail": "0001539497-26-003383",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155223/000153949726003383/exh4_2-2v25psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: enforcement action)",
+      "date": "2026-12-18",
+      "headline": "BMO 2026-5C17 Mortgage Trust  (CIK 0002155223) \u2014 Item 8.01 8-K referencing 'enforcement action'",
+      "detail": "0001539497-26-003383",
+      "url": "https://www.sec.gov/Archives/edgar/data/2155223/000153949726003383/exh4_2-35c16psa.htm",
+      "tags": []
+    },
+    {
+      "source": "Marler Blog (food safety plaintiff bar)",
+      "date": "2026-12-18",
+      "headline": "Diamond Shruumz Indictment: Three Charged Over \u201cMushroom\u201d Chocolates Tied to 180 Illnesses",
+      "detail": "<figure class=\"wp-block-image aligncenter size-large\" style=\"height: auto; height: auto;\"><img alt=\"\" class=\"wp-image-49722\" height=\"640\" src=\"https://www.marlerblog.com/files/2026/12/HZmm4_EX0AAh0rl-512x640.jpeg\" style=\"height: auto; height: auto;\" width=\"512\" /></figure>\n<p class=\"wp-block-paragra",
+      "url": "https://www.marlerblog.com/case-news/diamond-shruumz-indictment-three-charged-over-mushroom-chocolates-tied-to-180-illnesses/",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "Marler Blog (food safety plaintiff bar)",
+      "date": "2026-12-18",
+      "headline": "Federal Judge Denies Target\u2019s Motion to Dismiss in Nara Organics Infant Formula Botulism Lawsuit",
+      "detail": "<figure class=\"wp-block-image aligncenter size-full\" style=\"height: auto; height: auto;\"><img alt=\"\" class=\"wp-image-49719\" height=\"512\" src=\"https://www.marlerblog.com/files/2026/12/unnamed.png\" style=\"height: auto; height: auto;\" width=\"512\" /></figure>\n<p class=\"wp-block-paragraph\">On Thursday, D",
+      "url": "https://www.marlerblog.com/case-news/federal-judge-denies-targets-motion-to-dismiss-in-nara-organics-infant-formula-botulism-lawsuit/",
+      "tags": [
+        "multi-state",
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-18",
+      "headline": "$2.08M Quatrro data breach class action settlement",
+      "detail": "<p>U.S. residents affected by the Quatrro data breach may claim up to $3,000 or an alternative cash payment, plus credit monitoring, by Feb. 3, 2027.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2-08m-quatrro-data-breach-class-action-se",
+      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/2-08m-quatrro-data-breach-class-action-settlement/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-18",
+      "headline": "Class action lawsuit claims Coca-Cola violated TCPA by texting after opt-out requests",
+      "detail": "<p>A new class action lawsuit alleges Coca-Cola sent promotional text messages to consumers who had asked not to receive them.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/class-action-lawsuit-claims-coca-cola-violated-tcpa-by-texting-after-opt-out",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/class-action-lawsuit-claims-coca-cola-violated-tcpa-by-texting-after-opt-out-requests/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-18",
+      "headline": "YouTube class action lawsuit claims Super Chat payment splits are not disclosed",
+      "detail": "<p>A YouTube viewer is suing the video platform, claiming it does not tell fans how much of the money they send creators actually reaches them.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/youtube-class-action-lawsuit-claims-super-chat-payment-spli",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/youtube-class-action-lawsuit-claims-super-chat-payment-splits-are-not-disclosed/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-18",
+      "headline": "Kraft Heinz faces class action lawsuit over unpaid wages claims",
+      "detail": "<p>A new class action lawsuit alleges Kraft Heinz failed to pay hourly manufacturing employees for all hours worked, including overtime for hours exceeding 40 per week.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/kraft-heinz-faces-class-action-law",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/kraft-heinz-faces-class-action-lawsuit-over-unpaid-wages-claims/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-18",
+      "headline": "Nutribullet hit with two class action lawsuits after blender recall",
+      "detail": "<p>Two consumers are suing Nutribullet, claiming its 600 and 900 series personal blenders can forcibly separate during use and expose users to burns and cuts.\u00a0... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/nutribullet-hit-with-two-class-action-lawsu",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/nutribullet-hit-with-two-class-action-lawsuits-after-blender-recall/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-17T00:00:00",
+      "headline": "American Play Recalls Vuly Play Children\u2019s Playground Equipment Due to Risk of Serious Injury from Fall Hazard",
+      "detail": "This recall involves Vuly Play\u2019s home playground equipment: the Vuly Max 2.1 swing sets and the Quest 2.1 monkey bar playsets. Only the sets\u2019 swing seat, sold individually as an add-on accessory and as part of the playground equipment, is included in this recall. The swing\u2019s plastic seat is cream in",
+      "url": "https://www.cpsc.gov/Recalls/2027/American-Play-Recalls-Vuly-Play-Childrens-Playground-Equipment-Due-to-Risk-of-Serious-Injury-from-Fall-Hazard",
+      "tags": []
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-17T00:00:00",
+      "headline": "Arbor Scientific Recalls Digital Timers and Calipers Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Button Cell Batteries",
+      "detail": "This recall involves Arbor Scientific Digital Stopwatch Timers, Model 52-3200 and Digital Calipers, Model 01-1030.  The Digital Stopwatch Timers come in white and have red buttons and yellow cords. The digital calipers are approximately 9.25 in length and come in black with a stainless-steel ruler. ",
+      "url": "https://www.cpsc.gov/Recalls/2027/Arbor-Scientific-Recalls-Digital-Timers-and-Calipers-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Button-Cell-Batteries",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-17T00:00:00",
+      "headline": "Bashert Recalls Greaton, Treaton and Nutan Mattresses Due to Risk of Serious Injury or Death from Fire Hazard; Violate Mandatory Standard for Mattress Flammability",
+      "detail": "This recall involves Bashert\u2019s Greaton, Treaton and Nutan mattresses. The mattresses are blue, gray or white and between 4-inchesand 9-inches thick. They were sold compressed in a box in six different sizes: full XL (80 inches by 54 inches), queen (80 inches by 60 inches) California king (84 inches ",
+      "url": "https://www.cpsc.gov/Recalls/2027/Bashert-Recalls-Greaton-Treaton-and-Nutan-Mattresses-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard-Violate-Mandatory-Standard-for-Mattress-Flammability",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-17T00:00:00",
+      "headline": "BAYUE-AC Recalls Roll-up Blinds Due to Risk of Serious Injury or Death from Strangulation and Entanglement Hazards; Violate Federal Regulations for Window Coverings",
+      "detail": "This recall involves Bayue Roll-Up Bamboo Blinds, model ZL-26721-12. The blinds were sold in coffee, natural, maroon, carbonized and black and in sizes ranging from 28 to 65 inches wide and 40 to 63 inches high. The blinds consist of narrow horizontal woven bamboo slats, a top mounting rail, and cor",
+      "url": "https://www.cpsc.gov/Recalls/2027/BAYUE-AC-Recalls-Roll-up-Blinds-Due-to-Risk-of-Serious-Injury-or-Death-from-Strangulation-and-Entanglement-Hazards-Violate-Federal-Regulations-for-Window-Coverings",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-17T00:00:00",
+      "headline": "Black & Decker Recalls Over One Million of Certain DEWALT 10\u201d Circular Saw Blades Due to Risk of Serious Injury from Puncture and Laceration Hazards",
+      "detail": "This recall involves DWA11060 and DWA11080 10\u201d diameter circular saw blades manufactured on or before September 16, 2026. The recalled blades are used on table saws and miter saws. The DWA11080 model blade includes 80 carbide teeth and the packaging advertised using the blades for \u201cfine finish\u201d cutt",
+      "url": "https://www.cpsc.gov/Recalls/2027/Black-Decker-Recalls-Over-One-Million-of-Certain-DEWALT-10-Circular-Saw-Blades-Due-to-Risk-of-Serious-Injury-from-Puncture-and-Laceration-Hazards",
+      "tags": []
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-17T00:00:00",
+      "headline": "CLAM Outdoors Recalls Rechargeable Hand Warmers Due to Risk of Serious Injury or Death from Fire and Burn Hazards",
+      "detail": "This recall involves CLAM-branded rechargeable hand warmers. The gray with blue hand warmers were sold in packs of two warmers that can be magnetically joined together and include a charging cable. The hand warmers have a USB-C port to charge the built-in lithium-ion batteries in each unit. The adju",
+      "url": "https://www.cpsc.gov/Recalls/2027/CLAM-Outdoors-Recalls-Rechargeable-Hand-Warmers-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-17T00:00:00",
+      "headline": "CompoCloset Recalls Dry Flush Toilets and Adapter Kits Due to Risk of Serious Injury or Death from Fire Hazard",
+      "detail": "This recall involves the S1 Dry Flush Sealing Toilets and S1 Adapter Kits that use a rechargeable lithium-ion battery pack. The toilets and adapter kits are intended for use in RVs, vans, cabins, boats and tiny spaces. The toilets are colored white or gray (sold as \u201cNoir\u201d). The adapter kit component",
+      "url": "https://www.cpsc.gov/Recalls/2027/CompoCloset-Recalls-Dry-Flush-Toilets-and-Adapter-Kits-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-Hazard",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-17T00:00:00",
+      "headline": "Forney Recalls Pressure Washer Hoses Due to Risk of Serious Injury from Impact and Burn Hazards",
+      "detail": "This recall involves Forney pressure washer hoses (item number 75183). The black rubber hoses measure 3/8 inch in diameter and 50 feet long and are used to carry pressurized water from a pressure washer to a spray gun. Each hose has metal male-threaded fittings at both ends. The Forney name, maximum",
+      "url": "https://www.cpsc.gov/Recalls/2027/Forney-Recalls-Pressure-Washer-Hoses-Due-to-Risk-of-Serious-Injury-from-Impact-and-Burn-Hazards",
+      "tags": []
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-17T00:00:00",
+      "headline": "Guangdong Global Lihua Technology Group Recalls Anrli Youth All-Terrain Vehicles (ATVs) Due to Risk of Serious Injury or Death from Crash Hazard; Violate Mandatory Standard for ATVs",
+      "detail": "This recall involves Anrli Youth 36V 500W Electric All-Terrain Vehicles (ATVs), sold under Wayfair SKU ARCI1106. The youth ATVs come in black, red and blue. The youth ATVs do not have any distinguishing labels.",
+      "url": "https://www.cpsc.gov/Recalls/2027/Guangdong-Global-Lihua-Technology-Group-Recalls-Anrli-Youth-All-Terrain-Vehicles-ATVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Mandatory-Standard-for-ATVs",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-17T00:00:00",
+      "headline": "iGarden Recalls Swim Jets Due to Entrapment and Drowning Hazards; Violate Virginia Graeme Baker Pool & Spa Safety Act\n",
+      "detail": "This recall involves iGarden P-series swim jets sold under model numbers P100, P160, P200, P230 and P1100. The swim jets consist of a silver metal housing with a large circular jet opening in the front. The plastic insert at the jet opening resembles a wheel with a small round plastic hub connecting",
+      "url": "https://www.cpsc.gov/Recalls/2027/iGarden-Recalls-Swim-Jets-Due-to-Entrapment-and-Drowning-Hazards-Violate-Virginia-Graeme-Baker-Pool-Spa-Safety-Act",
+      "tags": []
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-17T00:00:00",
+      "headline": "LiCB Expands Recall of Button Cell and Coin Batteries Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Federal Statute for Child-Resistant Packaging of Button Cell and Coin Batteries",
+      "detail": "This recall involves LiCB-branded lithium button cell and coin batteries. The 3V batteries are silver. The CR1225 batteries were sold in a single pack of five batteries and the CR1632 batteries were sold as two packs, each with five batteries. The brand name, \u201cLiCB\u201d and either \u201cCR1225\u201d or \u201cCR1632\u201d a",
+      "url": "https://www.cpsc.gov/Recalls/2027/LiCB-Expands-Recall-of-Button-Cell-and-Coin-Batteries-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Federal-Statute-for-Child-Resistant-Packaging-of-Button-Cell-and-Coin-Batteries",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-17T00:00:00",
+      "headline": "NIOIIKIT Recalls Rocking Chairs Due to Risk of Serious Injury or Death from Fall Hazard",
+      "detail": "This recall involves NIOIIKIT rocking chairs model number: RC-01, SKU: CZRC-001FN. The chairs come in black, dark gray, green, ivory, khaki, light blue, light gray, olive green, orange, pink and yellow. The rocking chairs have an upholstered seat and back with a black metal frame connecting the seat",
+      "url": "https://www.cpsc.gov/Recalls/2027/NIOIIKIT-Recalls-Rocking-Chairs-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-17T00:00:00",
+      "headline": "Preppy Goose Recalls Children\u2019s Pajama Sets Due to Risk of Serious Injury or Death from Burn Hazard; Violate Mandatory Standard for Children\u2019s Sleepwear",
+      "detail": "This recall involves Preppy Goose-branded pajama sets. The satin pajamas have a long-sleeved shirt with buttons and a front pocket and matching pants The pajama sets were sold in children\u2019s sizes 6/6X, 7/8, 10/12 and 14/16, and in the following prints and colors: blue (Disco Cherries), purple (Santa",
+      "url": "https://www.cpsc.gov/Recalls/2027/Preppy-Goose-Recalls-Childrens-Pajama-Sets-Due-to-Risk-of-Serious-Injury-or-Death-from-Burn-Hazard-Violate-Mandatory-Standard-for-Childrens-Sleepwear",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-17T00:00:00",
+      "headline": "Propain Recalls Spindrift 5 AL Mountain Bicycles Due to Risk of Serious Injury or Death from Fall Hazard\u202f",
+      "detail": "This recall involves Spindrift 5 AL full-suspension mountain bicycles with aluminum alloy frames. The bicycles were sold in silver, lavender and green, and in small and medium frame sizes. The \u201cPropain\u201d logo appears on both sides of the upper portion of the down tube. The serial number is located un",
+      "url": "https://www.cpsc.gov/Recalls/2027/Propain-Recalls-Spindrift-5-AL-Mountain-Bicycles-Due-to-Risk-of-Serious-Injury-or-Death-from-Fall-Hazard%E2%80%AF",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-17T00:00:00",
+      "headline": "Right Way Light Recalls Funride Youth All-Terrain Vehicles (ATVs) Due to Risk of Serious Injury or Death from Crash Hazard; Violate Mandatory Standard for ATVs",
+      "detail": "This recall involves Funride 36V 500W Electric Youth All-Terrain Vehicles (ATVs), sold under Wayfair SKU FNOI1002. The youth ATVs come in blue, black, red, and red/black colors. The youth ATVs do not have any distinguishing labels. ",
+      "url": "https://www.cpsc.gov/Recalls/2027/Right-Way-Light-Recalls-Funride-Youth-All-Terrain-Vehicles-ATVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Crash-Hazard-Violate-Mandatory-Standard-for-ATVs",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-17T00:00:00",
+      "headline": "There For You Recalls Light-Up Party Banners Due to Risk of Serious Injury or Death from Battery Ingestion; Violate Mandatory Standard for Consumer Products with Coin Batteries",
+      "detail": "This recall involves OuMuaMua Luau Tiki Bar Banners with LED light strips. The banners have colorful tropical graphics, Tiki masks and the words \"TIKI BAR\" in large red letters. The LED light strips are attached along the top and bottom edges of the banners with two pre-installed CR2032 batteries. T",
+      "url": "https://www.cpsc.gov/Recalls/2027/There-For-You-Recalls-Light-Up-Party-Banners-Due-to-Risk-of-Serious-Injury-or-Death-from-Battery-Ingestion-Violate-Mandatory-Standard-for-Consumer-Products-with-Coin-Batteries",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-17T00:00:00",
+      "headline": "Vanderhall Expands Recall of Brawley GTS Electric Recreational Off-road Vehicles (ROVs) Due to Risk of Serious Injury or Death from Injury and Crash Hazard",
+      "detail": "This recall involves all Model Year 2024-2026 Brawley GTS Electric ROVs. Each vehicle has a unique VIN number located under the dashboard on the driver\u2019s side of the vehicle. The VIN Numbers for the recalled vehicles range from XXXXXXXXXXXXX5927through XXXXXXXXXXXXX6152 and can be found under the da",
+      "url": "https://www.cpsc.gov/Recalls/2027/Vanderhall-Expands-Recall-of-Brawley-GTS-Electric-Recreational-Off-road-Vehicles-ROVs-Due-to-Risk-of-Serious-Injury-or-Death-from-Injury-and-Crash-Hazard",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "2026-12-17T00:00:00",
+      "headline": "ZZZTLI Recalls IMSGVIFO Roll-Up Bamboo Blinds Due to Risk of Serious Injury or Death from Strangulation and Entanglement Hazards; Violate Federal Regulations for Window Coverings",
+      "detail": "This recall involves IMSGVIFO Roll-Up Bamboo Blinds, model ZL-TH001. The blinds come in bamboo color and measure 72 inches long and 35 inches wide. The blinds consist of narrow horizontal woven bamboo slats, a top mounting rail and cords used to raise and lower the blinds. The blinds do not have any",
+      "url": "https://www.cpsc.gov/Recalls/2027/ZZZTLI-Recalls-IMSGVIFO-Roll-Up-Bamboo-Blinds-Due-to-Risk-of-Serious-Injury-or-Death-from-Strangulation-and-Entanglement-Hazards-Violate-Federal-Regulations-for-Window-Coverings",
+      "tags": [
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: enforcement action)",
+      "date": "2026-12-17",
+      "headline": "Sadot Group Inc.  (SDOT)  (CIK 0001701756) \u2014 Item 8.01 8-K referencing 'enforcement action'",
+      "detail": "0001731122-26-001534",
+      "url": "https://www.sec.gov/Archives/edgar/data/1701756/000173112226001534/e8134_8-k.htm",
+      "tags": []
+    },
+    {
+      "source": "Marler Blog (food safety plaintiff bar)",
+      "date": "2026-12-17",
+      "headline": "FDA Added Three Outbreaks to Its Table on December 16:\u00a0Salmonella\u00a0Bareilly With USDA Also Investigating, and Two\u00a0Listeria\u00a0Files, One of Them Numbered Before the O145 Outbreak It Sat Behind. The E. coli O145:H28 Count Is 48. Nine Open Files, 257 Sick, No Food Named in Any of Them.",
+      "detail": "<figure class=\"wp-block-image aligncenter size-large\" style=\"height: auto; height: auto;\"><img alt=\"\" class=\"wp-image-40207\" height=\"480\" src=\"https://www.marlerblog.com/files/2022/05/FDA_1-640x480.webp\" style=\"height: auto; height: auto;\" width=\"640\" /></figure>\n<p class=\"wp-block-paragraph\">As of ",
+      "url": "https://www.marlerblog.com/case-news/fda-added-three-outbreaks-to-its-table-on-december-16-salmonella-bareilly-with-usda-also-investigating-and-two-listeria-files-one-of-them-numbered-before-the-o145-outbreak-it-sa/",
+      "tags": [
+        "multi-state",
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-17",
+      "headline": "$1.2M healthcare billing company data breach class action settlement",
+      "detail": "<p>Designed Receivable Solutions data breach settlement offers up to $2,500 for losses, a $50 cash payment and credit monitoring. Claims are due Feb. 8, 2027.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/1-2m-healthcare-billing-company-",
+      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/1-2m-healthcare-billing-company-data-breach-class-action-settlement/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-17",
+      "headline": "$10M Spokeo personal data class action settlement",
+      "detail": "<p>Spokeo agreed to a $10 million settlement over teaser profiles showing consumers\u2019 names and addresses. Eligible individuals from nine states can file claims by Feb. 1, 2027.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/10m-spokeo-per",
+      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/10m-spokeo-personal-data-class-action-settlement/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-17",
+      "headline": "BYOMA class action lawsuit alleges skincare products not oil-free, alcohol-free",
+      "detail": "<p>A new class action lawsuit alleges skincare company BYOMA falsely markets certain products as \u201coil-free\u201d and/or \u201calcohol-free.\u201d... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/byoma-class-action-lawsuit-alleges-skincare-products-not-oil-free-alcoho",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/byoma-class-action-lawsuit-alleges-skincare-products-not-oil-free-alcohol-free/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-17",
+      "headline": "Toyota class action lawsuit claims HVAC defect causes water to leak into Lexus vehicles",
+      "detail": "<p>Toyota sold certain Lexus vehicles with a defective heating, ventilation and air conditioning evaporator drain hose, a new class action lawsuit alleges.<br />\n... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/toyota-class-action-lawsuit-claims-hvac-",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/toyota-class-action-lawsuit-claims-hvac-defect-causes-water-to-leak-into-lexus-vehicles/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-17",
+      "headline": "Pep Boys accused of violating TCPA quiet hours with early morning text messages",
+      "detail": "<p>A new class action lawsuit accuses Pep Boys of sending customers marketing text messages before 8 a.m., violating federal restrictions on telemarketing under the Telephone Consumer Protection Act (TCPA).... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-n",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/pep-boys-accused-of-violating-tcpa-quiet-hours-with-early-morning-text-messages/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-17",
+      "headline": "Mazda recalls 142K vehicles over Takata airbag rupture risk",
+      "detail": "<p>Mazda is recalling around 142,000 vehicles due to a potentially dangerous Takata airbag defect that may cause the airbag to rupture and send sharp metal fragments into the vehicle's cabin, posing a significant risk to occupants.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/laws",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/mazda-recalls-142k-vehicles-over-takata-airbag-rupture-risk/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-16",
+      "headline": "Spectrum lawsuit: Were you charged for unreturned equipment?",
+      "detail": "<p>Were you charged a Spectrum unreturned equipment fee after canceling your service? You may qualify to join a Spectrum lawsuit investigation.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/investigations/spectrum-unreturned-equipment-fees-class-action-lawsuit/\"",
+      "url": "https://topclassactions.com/lawsuit-settlements/investigations/spectrum-unreturned-equipment-fees-class-action-lawsuit/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-16",
+      "headline": "$5.2M Gunton TCPA class action settlement",
+      "detail": "<p>The Gunton TCPA class action settlement provides $5.2 million in benefits, with eligible consumers receiving about $35. File by Feb. 4, 2027.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/5-2m-gunton-tcpa-class-action-settlement/\">Rea",
+      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/5-2m-gunton-tcpa-class-action-settlement/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-16",
+      "headline": "Hertz class action lawsuit alleges renters\u2019 driver\u2019s license images were stolen, sold",
+      "detail": "<p>A consumer is suing Hertz and identity verification company IDScan.net, claiming images of renters' driver's licenses were taken from IDScan's cloud and sold to criminals.\u00a0... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/hertz-class-action-lawsuit-",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/hertz-class-action-lawsuit-alleges-renters-drivers-license-images-were-stolen-sold/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-16",
+      "headline": "Truist Bank faces class action lawsuit over alleged unpaid wages, off-the-clock work",
+      "detail": "<p>A new collective and class action lawsuit accuses North Carolina-based Truist Bank of failing to pay hourly specialists for required computer setup and other tasks before and after their scheduled shifts.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/truist-bank-faces-class-action-lawsuit-over-alleged-unpaid-wages-off-the-clock-work/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-16",
+      "headline": "Ford accused in class action lawsuit of hiding carbon monoxide leaks",
+      "detail": "<p>A new class action lawsuit claims automaker Ford knew for years that catalytic converters in some of its SUVs crack and leak exhaust but waited until two people died to recall them. ... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/ford-accused-in-c",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/ford-accused-in-class-action-lawsuit-of-hiding-carbon-monoxide-leaks/",
+      "tags": [
+        "class-action",
+        "fatality-linked"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-16",
+      "headline": "Mood Fabrics faces class action lawsuit over allegedly illegal shipping protection fee",
+      "detail": "<p>A new class action lawsuit alleges Mood Fabrics, a New York fabric retailer and wholesaler, unlawfully charges consumers for a shipping protection fee they never chose to add to their order.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/mood-fabr",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/mood-fabrics-faces-class-action-lawsuit-over-allegedly-illegal-shipping-protection-fee/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-16",
+      "headline": "Frozen biscuits recalled from Wendy\u2019s, other restaurants due to listeria risk",
+      "detail": "<p>Pioneer Frozen Foods is recalling more than 1.8 million cases of frozen biscuits due to a risk of listeria contamination.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/frozen-biscuits-recalled-from-wendys-other-restaurants-due-to-listeria-risk/\">",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/frozen-biscuits-recalled-from-wendys-other-restaurants-due-to-listeria-risk/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: subpoena)",
+      "date": "2026-12-15",
+      "headline": "BANK 2026-BNK53  (CIK 0002167004) \u2014 Item 8.01 8-K referencing 'subpoena'",
+      "detail": "0001539497-26-003334",
+      "url": "https://www.sec.gov/Archives/edgar/data/2167004/000153949726003334/exh4_2-c36psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: subpoena)",
+      "date": "2026-12-15",
+      "headline": "BBCMS Mortgage Trust 2026-5C44  (CIK 0002168148) \u2014 Item 8.01 8-K referencing 'subpoena'",
+      "detail": "0001539497-26-003342",
+      "url": "https://www.sec.gov/Archives/edgar/data/2168148/000153949726003342/exh4_5-5yr24psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: subpoena)",
+      "date": "2026-12-15",
+      "headline": "BBCMS Mortgage Trust 2026-5C44  (CIK 0002168148) \u2014 Item 8.01 8-K referencing 'subpoena'",
+      "detail": "0001539497-26-003342",
+      "url": "https://www.sec.gov/Archives/edgar/data/2168148/000153949726003342/exh4_2-v24psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: subpoena)",
+      "date": "2026-12-15",
+      "headline": "BBCMS Mortgage Trust 2026-5C44  (CIK 0002168148) \u2014 Item 8.01 8-K referencing 'subpoena'",
+      "detail": "0001539497-26-003342",
+      "url": "https://www.sec.gov/Archives/edgar/data/2168148/000153949726003342/exh4_6-v21psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: subpoena)",
+      "date": "2026-12-15",
+      "headline": "Citigroup Commercial Mortgage Trust 2026-MFAM2  (CIK 0002161829) \u2014 Item 8.01 8-K referencing 'subpoena'",
+      "detail": "0001539497-26-003343",
+      "url": "https://www.sec.gov/Archives/edgar/data/2161829/000153949726003343/exh4_1-mfam2psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: subpoena)",
+      "date": "2026-12-15",
+      "headline": "BBCMS Mortgage Trust 2026-5C44  (CIK 0002168148) \u2014 Item 8.01 8-K referencing 'subpoena'",
+      "detail": "0001539497-26-003342",
+      "url": "https://www.sec.gov/Archives/edgar/data/2168148/000153949726003342/exh4_4-v25psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: enforcement action)",
+      "date": "2026-12-15",
+      "headline": "BBCMS Mortgage Trust 2026-5C44  (CIK 0002168148) \u2014 Item 8.01 8-K referencing 'enforcement action'",
+      "detail": "0001539497-26-003342",
+      "url": "https://www.sec.gov/Archives/edgar/data/2168148/000153949726003342/exh4_5-5yr24psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: enforcement action)",
+      "date": "2026-12-15",
+      "headline": "BANK 2026-BNK53  (CIK 0002167004) \u2014 Item 8.01 8-K referencing 'enforcement action'",
+      "detail": "0001539497-26-003334",
+      "url": "https://www.sec.gov/Archives/edgar/data/2167004/000153949726003334/exh4_2-c36psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: enforcement action)",
+      "date": "2026-12-15",
+      "headline": "BBCMS Mortgage Trust 2026-5C44  (CIK 0002168148) \u2014 Item 8.01 8-K referencing 'enforcement action'",
+      "detail": "0001539497-26-003342",
+      "url": "https://www.sec.gov/Archives/edgar/data/2168148/000153949726003342/exh4_2-v24psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: enforcement action)",
+      "date": "2026-12-15",
+      "headline": "BBCMS Mortgage Trust 2026-5C44  (CIK 0002168148) \u2014 Item 8.01 8-K referencing 'enforcement action'",
+      "detail": "0001539497-26-003342",
+      "url": "https://www.sec.gov/Archives/edgar/data/2168148/000153949726003342/exh4_6-v21psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: enforcement action)",
+      "date": "2026-12-15",
+      "headline": "Citigroup Commercial Mortgage Trust 2026-MFAM2  (CIK 0002161829) \u2014 Item 8.01 8-K referencing 'enforcement action'",
+      "detail": "0001539497-26-003343",
+      "url": "https://www.sec.gov/Archives/edgar/data/2161829/000153949726003343/exh4_1-mfam2psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: enforcement action)",
+      "date": "2026-12-15",
+      "headline": "BBCMS Mortgage Trust 2026-5C44  (CIK 0002168148) \u2014 Item 8.01 8-K referencing 'enforcement action'",
+      "detail": "0001539497-26-003342",
+      "url": "https://www.sec.gov/Archives/edgar/data/2168148/000153949726003342/exh4_4-v25psa.htm",
+      "tags": []
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-15",
+      "headline": "bareMinerals class action lawsuit alleges powder makeup contains lead, arsenic",
+      "detail": "<p>A new class action lawsuit alleges Orveon\u2019s bareMinerals powder foundations and setting powders contain heavy metals, including lead and arsenic, despite the brand\u2019s clean-beauty marketing.<br />\n... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/bar",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/bareminerals-class-action-lawsuit-alleges-powder-makeup-contains-lead-arsenic/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-15",
+      "headline": "Two Honda class action lawsuits claim cyberattack exposed customers\u2019 anti-theft codes",
+      "detail": "<p>According to two new class action lawsuits filed on Dec. 1, Honda failed to protect the Social Security numbers and other sensitive information of its customers before cybercriminals breached its systems.<br />\n... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/l",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/two-honda-class-action-lawsuits-claim-cyberattack-exposed-customers-anti-theft-codes/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-15",
+      "headline": "Betterment class action lawsuit claims company shared consumers\u2019 data with third parties",
+      "detail": "<p>A new class action lawsuit alleges financial technology company Betterment shared consumers\u2019 data with third parties without their consent.</p>\n<p>Lead plaintiff Jeffrey Iwasaki claims Betterment collected and shared the data of consumers despite having promised them that they could control wheth",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/betterment-class-action-lawsuit-claims-company-shared-consumers-data-with-third-parties/",
+      "tags": [
+        "multi-state",
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-15",
+      "headline": "Amazon hit with class action lawsuit over alleged unpaid wages in Colorado",
+      "detail": "<p>A former warehouse worker claims Amazon owes its Colorado employees unpaid wages for time spent waiting in line to clock in and for shortened rest and meal breaks.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/amazon-hit-with-class-action-lawsuit",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/amazon-hit-with-class-action-lawsuit-over-alleged-unpaid-wages-in-colorado/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-15",
+      "headline": "Stellantis recalls more than 82K Ram 1500 Classic trucks over ABS braking error",
+      "detail": "<p>Stellantis is recalling more than 82,000 Ram 1500 Classic pickup trucks due to a software glitch in the anti-lock brake module that poses a heightened risk of crashes. The recall affects model-year 2022 through 2024 vehicles.<br />\n... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/stellantis-recalls-more-than-82k-ram-1500-classic-trucks-over-abs-braking-error/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-15",
+      "headline": "31.5M Nutribullet blenders recalled over safety hazards, injuries",
+      "detail": "<p>Capital Brands is recalling approximately 31.5 million blenders, in addition to around 782,914 sold in Canada, due to potential safety hazards. Nutribullet announced the recall on Dec. 10, affecting units sold in the United States and Canada.... <a class=\"simple-btn-link\" href=\"https://topclassac",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/31-5m-nutribullet-blenders-recalled-over-safety-hazards-injuries/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: subpoena)",
+      "date": "2026-12-14",
+      "headline": "nmr 2026-nv1 commercial mortgage trust  (CIK 0002167696) \u2014 Item 8.01 8-K referencing 'subpoena'",
+      "detail": "0001539497-26-003329",
+      "url": "https://www.sec.gov/Archives/edgar/data/2167696/000153949726003329/exh4_4-5c42psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: subpoena)",
+      "date": "2026-12-14",
+      "headline": "nmr 2026-nv1 commercial mortgage trust  (CIK 0002167696) \u2014 Item 8.01 8-K referencing 'subpoena'",
+      "detail": "0001539497-26-003329",
+      "url": "https://www.sec.gov/Archives/edgar/data/2167696/000153949726003329/exh4_1-nmr2026nv1psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: subpoena)",
+      "date": "2026-12-14",
+      "headline": "nmr 2026-nv1 commercial mortgage trust  (CIK 0002167696) \u2014 Item 8.01 8-K referencing 'subpoena'",
+      "detail": "0001539497-26-003329",
+      "url": "https://www.sec.gov/Archives/edgar/data/2167696/000153949726003329/exh4_3-v24psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: subpoena)",
+      "date": "2026-12-14",
+      "headline": "nmr 2026-nv1 commercial mortgage trust  (CIK 0002167696) \u2014 Item 8.01 8-K referencing 'subpoena'",
+      "detail": "0001539497-26-003329",
+      "url": "https://www.sec.gov/Archives/edgar/data/2167696/000153949726003329/exh4_2-v25psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: enforcement action)",
+      "date": "2026-12-14",
+      "headline": "nmr 2026-nv1 commercial mortgage trust  (CIK 0002167696) \u2014 Item 8.01 8-K referencing 'enforcement action'",
+      "detail": "0001539497-26-003329",
+      "url": "https://www.sec.gov/Archives/edgar/data/2167696/000153949726003329/exh4_4-5c42psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: enforcement action)",
+      "date": "2026-12-14",
+      "headline": "nmr 2026-nv1 commercial mortgage trust  (CIK 0002167696) \u2014 Item 8.01 8-K referencing 'enforcement action'",
+      "detail": "0001539497-26-003329",
+      "url": "https://www.sec.gov/Archives/edgar/data/2167696/000153949726003329/exh4_3-v24psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: enforcement action)",
+      "date": "2026-12-14",
+      "headline": "nmr 2026-nv1 commercial mortgage trust  (CIK 0002167696) \u2014 Item 8.01 8-K referencing 'enforcement action'",
+      "detail": "0001539497-26-003329",
+      "url": "https://www.sec.gov/Archives/edgar/data/2167696/000153949726003329/exh4_1-nmr2026nv1psa.htm",
+      "tags": []
+    },
+    {
+      "source": "SEC 8-K (Item 8.01: enforcement action)",
+      "date": "2026-12-14",
+      "headline": "nmr 2026-nv1 commercial mortgage trust  (CIK 0002167696) \u2014 Item 8.01 8-K referencing 'enforcement action'",
+      "detail": "0001539497-26-003329",
+      "url": "https://www.sec.gov/Archives/edgar/data/2167696/000153949726003329/exh4_2-v25psa.htm",
+      "tags": []
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-14",
+      "headline": "Honda, Denso fuel pump class action settlement",
+      "detail": "<p>The Honda and Denso class action settlement offers fuel pump cost reimbursement and up to 15 years or 150,000 miles of repairs for eligible vehicles.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/honda-denso-fuel-pump-class-action-set",
+      "url": "https://topclassactions.com/lawsuit-settlements/open-lawsuit-settlements/honda-denso-fuel-pump-class-action-settlement/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-14",
+      "headline": "Class action lawsuit claims Dr. Squatch falsely advertised products as \u2018Made in USA\u2019",
+      "detail": "<p>A new class action lawsuit accuses personal care company Dr. Squatch of falsely advertising its products as \u201cMade in USA.\u201d... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/class-action-lawsuit-claims-dr-squatch-falsely-advertised-products-as-made-in",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/class-action-lawsuit-claims-dr-squatch-falsely-advertised-products-as-made-in-usa/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-14",
+      "headline": "Costco class action lawsuit alleges \u2018ethically sourced\u2019 products rely on child labor",
+      "detail": "<p>Costco is facing a class action lawsuit alleging the company misrepresented its efforts to prevent child and forced labor in the products available to members.... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/costco-class-action-lawsuit-alleges-ethi",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/costco-class-action-lawsuit-alleges-ethically-sourced-products-rely-on-child-labor/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-14",
+      "headline": "Class action lawsuit claims gas stations used AI to fix fuel prices",
+      "detail": "<p>A new class action lawsuit accuses Wawa, Speedway and four other major fuel retailers of using a common pricing algorithm to stop competing and push gas prices higher.<br />\n... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/class-action-lawsuit-clai",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/class-action-lawsuit-claims-gas-stations-used-ai-to-fix-fuel-prices/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-14",
+      "headline": "Perplexity faces class action over alleged Comet tracking despite privacy settings",
+      "detail": "<p>Perplexity is facing a new class action lawsuit alleging its Comet web browser sent users\u2019 browsing activity to the company even after they switched off a privacy setting.<br />\n... <a class=\"simple-btn-link\" href=\"https://topclassactions.com/lawsuit-settlements/lawsuit-news/perplexity-faces-clas",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/perplexity-faces-class-action-over-alleged-comet-tracking-despite-privacy-settings/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "Top Class Actions",
+      "date": "2026-12-14",
+      "headline": "More than 56K Ford Explorer, Transit vehicles recalled over engine defect",
+      "detail": "<p>Ford is recalling more than 56,000 vehicles over a defect that could cause engine failure or an underhood fire. The recall affects certain Ford Explorer and Transit models in which a connecting rod can break and allow engine oil to leak onto hot surfaces, raising the risk of a fire.... <a class=\"",
+      "url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/more-than-56k-ford-explorer-transit-vehicles-recalled-over-engine-defect/",
+      "tags": [
+        "class-action"
+      ]
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "1999-03-25T00:00:00",
+      "headline": "CPSC, Colorb\u00f6k Announce Recall of Blue's CluesTM Toy Notebooks",
+      "detail": "The \"Handy Dandy Notebook\" includes a crayon and 14 wipe-off pages. Consumers can identify the recalled notebooks by looking for the words \"1998 Colorb\u00f6k Paper Products Inc.\" on the notebook's back cover. The notebook measures about 4 inches wide and 4 inches long. The coils are red plastic, the fro",
+      "url": "https://www.cpsc.gov/Recalls/1999/CPSC-Colorbok-Announce-Recall-of-Blues-CluesTM-Toy-Notebooks",
+      "tags": []
+    },
+    {
+      "source": "CPSC Recall",
+      "date": "1999-03-25T00:00:00",
+      "headline": "CPSC, Woods Industries Inc. Announce Recall of Voltage Testers",
+      "detail": "These voltage testers are rated for 120 to 600 volts. \"Woods\u00ae\" and \"Taiwan\" are molded into the tester's case. The body of the test meter is black, and measures about 6.25 inches long by 2.4 inches wide and about 1.2 inches thick. The wire leads are red and black. The testers have model number 1307,",
+      "url": "https://www.cpsc.gov/Recalls/1999/CPSC-Woods-Industries-Inc-Announce-Recall-of-Voltage-Testers",
+      "tags": []
+    }
+  ]
+}
